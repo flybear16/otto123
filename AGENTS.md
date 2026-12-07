@@ -109,6 +109,6 @@ docsify serve .
 * 固件代码在独立仓库；本地 `src/` 目录只有空占位子目录
 * 静态网站托管于 GitHub Pages（flybear16.github.io/otto123，无自动化部署，推 main 即生效）
 * `.nojekyll` 文件存在，用于跳过 Jekyll 处理
-* `.gitignore` 排除：`.claude/`（本地 AI 配置）、`yitang/`（本地课程资料）、`.v2c/`（video2code 工具元数据）——这些目录仅存在于本地，不要试图提交
+* `.gitignore` 排除：`.claude/`（本地 AI 配置）、`yitang/`（本地课程资料）、`.v2c/`（video2code 工具元数据）、`.agents/` + `agent/` + `skills-lock.json`（dbskill 本地技能安装）——这些仅存在于本地，不要试图提交
 * `screenshot_pages.sh` 有语法错误（line 19: 字符串后有多余 `n`），使用前需修复
 * 多智能体角色设定见 README（main/creator/canmou/yunying/dev/jinhua）
