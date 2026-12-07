@@ -57,3 +57,8 @@ temp/
 config/secrets.json
 credentials/
 .v2c/
+
+# dbskill 本地工具安装（npx skills add 可随时重装）
+.agents/
+agent/
+skills-lock.json
