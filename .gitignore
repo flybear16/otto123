@@ -62,3 +62,8 @@ credentials/
 .agents/
 agent/
 skills-lock.json
+
+# AI 视觉课分包调研的原始页面快照和扫描件（体积大，可按 research/check_sources.py 重抓）
+docs/plans/2026-12-17-ai视觉课分包/research/pages/
+docs/plans/2026-12-17-ai视觉课分包/research/pages_check/
+docs/plans/2026-12-17-ai视觉课分包/research/dl_scan/

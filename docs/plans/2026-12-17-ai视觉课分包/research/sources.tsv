@@ -1,0 +1,351 @@
+id	topic	url	quote	fact	fetched_at	grade
+S3-001	国家平台AI专栏	http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202412/t20241202_1165500.html	在国家中小学智慧教育平台开设中小学人工智能教育栏目，广泛汇聚优质教育资源	教育部2024年11月通知要求在国家中小学智慧教育平台开设中小学人工智能教育栏目	2026-12-17	primary
+S3-002	国家平台AI学段分层	http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202412/t20241202_1165500.html	小学低年级段侧重感知和体验人工智能技术，小学高年级段和初中阶段侧重理解和应用人工智能技术，高中阶段侧重项目创作和前沿应用	教育部规定AI教育分学段实施：小学低年级感知体验，小学高年级和初中理解应用，高中项目创作	2026-12-17	primary
+S3-003	国家AI教师培训政策	http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202412/t20241202_1165500.html	要推动规模化教师供给。将人工智能教育教师培训纳入计划，提高教师专业化水平	教育部通知要求将人工智能教育教师培训纳入计划并提高教师专业化水平	2026-12-17	primary
+L-020	local	https://east196.cn/?p=645	本机 Docker 部署 0.18.3 跑通「模拟摄像头 → 运动检测 → CPU 推理 → 事件快照」全链路	用户自己的网站在 2026-11-25 记录了本机用 Docker 部署 Frigate 0.18.3 并跑通模拟摄像头到事件快照的全链路（用户自述的测试记录）	2026-12-16T18:37:30Z	primary
+S3-004	信息科技教学指南免费	https://jw.beijing.gov.cn/xxgk/2024zcwj/2024qtwj/202408/W020240905543232813376.pdf	教育部组织开发了义务教育信息科技教学指南及配套课件，将于2024年秋季学期投入使用，各地可在国家中小学智慧教育平台免费使用	教育部开发的义务教育信息科技教学指南及配套课件自2024年秋季学期起在国家中小学智慧教育平台免费提供	2026-12-17	primary
+S3-005	浙江AI通识指导意见	https://www.zjzs.net/art/2025/11/1/art_320_11674.html	初中阶段以“理解—应用—协同”为重点，重在深化理解与协同应用	浙江省2025年中小学人工智能通识教育指导意见规定初中阶段以理解—应用—协同为重点	2026-12-17	primary
+S3-006	浙江AI融入课程	https://www.zjzs.net/art/2025/11/1/art_320_11674.html	将人工智能教育有机融入信息科技、通用技术、科学、综合实践活动、劳动等课程	浙江省指导意见要求把人工智能教育融入信息科技等既有课程而非另设必修课	2026-12-17	primary
+S3-007	浙江AI经费保障	https://www.zjzs.net/art/2025/11/1/art_320_11674.html	加大经费投入，重点保障课程开发、师资培训、教学设备与实践活动开展	浙江省指导意见明确财政经费重点保障课程开发、师资培训、教学设备与实践活动	2026-12-17	primary
+S3-008	浙江省级AI学习平台	https://www.zjzs.net/art/2025/11/1/art_320_11674.html	建强用好省级中小学信息科技与人工智能学习平台，汇聚优质课程资源	浙江省指导意见要求建强省级中小学信息科技与人工智能学习平台并汇聚优质课程资源	2026-12-17	primary
+S3-009	浙江信息科技地方教材	https://static.cninfo.com.cn/finalpage/2025-04-25/1223294177.pdf	地方教材建设突出地域特色，以《信息科技》《中医药与健康》等为代表，通过动态修订机制实现内容迭代	浙版传媒年报显示信息科技教材是浙江地方教材代表并由集团出版发行	2026-12-17	primary
+S3-010	浙江AI学习平台站点	https://xxkj.zjer.cn/	中小学信息科技与人工智能学习平台	之江汇旗下设有中小学信息科技与人工智能学习平台xxkj.zjer.cn	2026-12-17	primary
+S3-011	商汤教育	https://www.sensetime.com/cn/news/56828	商汤教育平台已成长为AI教育领域的领先解决方案，涵盖教学实验平台、项目创作平台、精品课程、AI教材、拼搭机器人等核心“元资源”	商汤教育平台由教学实验平台、项目创作平台、精品课程、AI教材和拼搭机器人构成	2026-12-17	primary
+S3-012	商汤教育覆盖K12	https://www.sensetime.com/cn/news/56828	囊括从基础层面的AI素养教育到更高层级的AI专业教育，从K-12到高职、高校，全面满足各类AI教育需求	商汤教育课程覆盖K-12到高校的全学段人工智能教育需求	2026-12-17	primary
+S3-013	商汤师训	https://www.sensetime.com/cn/news/56828	AI师培“元”则汇聚了各类示范公开课、教研资料、教师培训视频等内容，为AI教师的培养和认证提供支持	商汤教育提供含示范课、教研资料、培训视频的教师培养与认证支持	2026-12-17	primary
+S1-001	A1国家指南发布方	https://www.cernet.edu.cn/xxh/focus/zc/202505/t20250513_2667990.shtml	近日，教育部基础教育教学指导委员会正式发布《中小学人工智能通识教育指南（2025年版）》	《中小学人工智能通识教育指南（2025年版）》由教育部基础教育教学指导委员会于2025年5月发布（发布报道刊于2025年5月13日）。	2026-12-17	primary
+S1-002	A1课程实施方式	https://www.cernet.edu.cn/xxh/focus/zc/202505/t20250513_2667990.shtml	灵活采用独立设课、跨学科融合、实践活动等方式，形成阶梯化、连贯性的教学安排	国家指南要求将人工智能教育纳入校本课程实施方案，灵活采用独立设课、跨学科融合、实践活动等方式安排教学，未设定全国统一的课时数。	2026-12-17	primary
+S1-003	A1学段分层内容	https://www.cernet.edu.cn/xxh/focus/zc/202505/t20250513_2667990.shtml	小学阶段侧重智能技术体验与兴趣培养，初中阶段强化技术原理认知与基础应用，高中阶段注重系统思维与创新实践	指南对三个学段的分层要求：小学重体验与兴趣、初中重技术原理认知与基础应用、高中重系统思维与创新实践。	2026-12-17	primary
+S1-004	A1初中阶段认知目标	https://www.cernet.edu.cn/xxh/focus/zc/202505/t20250513_2667990.shtml	认知方面侧重理解技术逻辑。掌握机器学习基本流程与监督学习概念，认知数据特征与算法选择的关系。	指南要求初中阶段掌握机器学习基本流程与监督学习概念，与本课程的目标检测主题直接对应。	2026-12-17	primary
+S1-005	A1教师培训要求	https://www.cernet.edu.cn/xxh/focus/zc/202505/t20250513_2667990.shtml	将人工智能教学能力纳入教师培训体系，分层开展通识培训、专项研修。	指南要求将人工智能教学能力纳入教师培训体系并分层开展通识培训、专项研修，是教师培训业务的直接政策依据。	2026-12-17	primary
+S1-006	A1企业人才任兼职教师	https://www.cernet.edu.cn/xxh/focus/zc/202505/t20250513_2667990.shtml	积极引进高校、科研院所、高科技企业中符合条件的专业人才担任人工智能教育兼职教师	指南鼓励引进高科技企业中符合条件的专业人才担任人工智能教育兼职教师。	2026-12-17	primary
+S1-007	A1企业课程产品研发	https://www.cernet.edu.cn/xxh/focus/zc/202505/t20250513_2667990.shtml	鼓励人工智能领军企业与教育科技公司，依托先进技术与教育经验，依据中小学生认知特点和人工智能课程要求，研发适配性强、科学性高的教学工具与课程产品	指南鼓励企业与教育科技公司研发适配中小学的教学工具与课程产品。	2026-12-17	primary
+S1-008	A1数据安全要求	https://www.cernet.edu.cn/xxh/focus/zc/202505/t20250513_2667990.shtml	制定人工智能教育数据安全管理规范，明确数据收集、存储、传输和使用的安全标准，建立隐私保护机制	指南要求制定人工智能教育数据安全管理规范并建立隐私保护机制。	2026-12-17	primary
+S2-001	A2行动计划印发机关	http://www.moe.gov.cn/srcsite/A16/s3342/202604/t20260410_1433240.html	教育部等五部门关于印发《“人工智能+教育”行动计划》的通知	《“人工智能+教育”行动计划》由教育部等五部门印发。	2026-12-17	primary
+S2-002	A2文号与印发语	http://www.moe.gov.cn/srcsite/A16/s3342/202604/t20260410_1433240.html	教科信〔2026〕1号 现将《“人工智能+教育”行动计划》印发给你们，请认真贯彻落实。	行动计划发文字号为教科信〔2026〕1号。	2026-12-17	primary
+S2-003	A2落款日期	http://www.moe.gov.cn/srcsite/A16/s3342/202604/t20260410_1433240.html	科技部 国家数据局 2026年4月2日	行动计划落款日期为2026年4月2日，教育部、国家发展改革委、工业和信息化部、科技部、国家数据局五部门联合署名。	2026-12-17	primary
+S2-004	A2官网发布日期	http://www.moe.gov.cn/srcsite/A16/s3342/202604/t20260410_1433240.html	发布日期：2026-04-10 来源：教育部	行动计划于2026年4月10日在教育部政府门户网站公开发布。	2026-12-17	primary
+S2-005	A2中小学课程要求一	http://www.moe.gov.cn/srcsite/A16/s3342/202604/t20260410_1433240.html	加快普及中小学生的人工智能教育。持续完善《中小学人工智能通识教育指南》，开齐开足开好人工智能相关课程。	行动计划要求加快普及中小学生人工智能教育、开齐开足开好人工智能相关课程。	2026-12-17	primary
+S2-006	A2中小学课程要求二	http://www.moe.gov.cn/srcsite/A16/s3342/202604/t20260410_1433240.html	推动人工智能教育全面纳入地方课程体系，指导各地研制人工智能课程指南，明确各学段课程目标、内容与课时要求。	行动计划要求推动人工智能教育全面纳入地方课程体系，各地课程指南须明确各学段课程目标、内容与课时要求。	2026-12-17	primary
+S3-901	A3全学段体系目标	http://www.moe.gov.cn/srcsite/A16/s3342/202604/t20260410_1433240.html	到2030年，人工智能与教育深度融合格局基本形成，构建起纵向贯通、横向联通的人工智能全学段教育和全社会通识教育体系	行动计划提出到2030年基本形成人工智能全学段教育和全社会通识教育体系。	2026-12-17	primary
+S3-902	A3通知印发	http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202412/t20241202_1165500.html	近日，教育部办公厅印发通知，探索中小学人工智能教育实施途径，加强中小学人工智能教育。	教育部办公厅于2024年11月印发《关于加强中小学人工智能教育的通知》（教育部官网2024年12月2日报道）。	2026-12-17	primary
+S3-903	A3学段分工	http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202412/t20241202_1165500.html	小学低年级段侧重感知和体验人工智能技术，小学高年级段和初中阶段侧重理解和应用人工智能技术，高中阶段侧重项目创作和前沿应用	通知明确学段分工：小学低年级感知体验，小学高年级和初中理解应用，高中项目创作和前沿应用。	2026-12-17	primary
+S3-904	A3普及时间表	https://jcjy.hust.edu.cn/info/1117/2594.htm	加大对教育薄弱地区支持力度，2030年前在中小学基本普及人工智能教育。	《教育部办公厅关于加强中小学人工智能教育的通知》提出2030年前在中小学基本普及人工智能教育。	2026-12-17	primary
+S3-905	B6教师培训纳入计划	https://jcjy.hust.edu.cn/info/1117/2594.htm	各地要将人工智能教育教师培训纳入计划，分层分类开展培训，提高教师专业化水平	通知要求各地将人工智能教育教师培训纳入计划、分层分类开展培训。	2026-12-17	primary
+S4-001	B4浙江行动方案印发	https://jyt.zj.gov.cn/art/2025/4/29/art_1532985_58943778.html	浙江省教育厅 浙江省发展和改革委员会 浙江省科学技术厅 浙江省数据局关于印发《浙江省推进“人工智能+教育”行动方案（2025—2029年）》的通知	《浙江省推进“人工智能+教育”行动方案（2025—2029年）》由浙江省教育厅等四部门联合印发。	2026-12-17	primary
+S4-002	B4浙江行动方案文号	https://jyt.zj.gov.cn/art/2025/4/29/art_1532985_58943778.html	文件编号: 浙教技〔2025〕24号	浙江行动方案文号为浙教技〔2025〕24号。	2026-12-17	primary
+S4-003	B4浙江行动方案发布日期	https://jyt.zj.gov.cn/art/2025/4/29/art_1532985_58943778.html	发布日期：2025-04-29 来源：省教育厅	浙江行动方案于2025年4月29日在省教育厅官网发布。	2026-12-17	primary
+S4-004	B4浙江2027课程体系目标	https://jyt.zj.gov.cn/art/2025/4/29/art_1532985_58943778.html	到2027年，统筹建立统一的算力调度管理机制，构建高标准、高质量的人工智能课程体系和评价体系	浙江行动方案提出到2027年构建高标准、高质量的人工智能课程体系和评价体系。	2026-12-17	primary
+S4-005	B4浙江2029普及目标	https://jyt.zj.gov.cn/art/2025/4/29/art_1532985_58943778.html	到2029年，实现人工智能教育基础设施的基本覆盖，各级各类学校广泛普及人工智能教育	浙江行动方案提出到2029年人工智能教育基础设施基本覆盖、各级各类学校广泛普及人工智能教育。	2026-12-17	primary
+S4-006	B4浙江试点数量指标	https://jyt.zj.gov.cn/art/2025/4/29/art_1532985_58943778.html	建好6个教育部中小学人工智能教育基地和100所省人工智能教育应用试点校，培育10个人工智能助力教育教学改革试点区、50所试点校	浙江将建6个教育部中小学人工智能教育基地、100所省人工智能教育应用试点校、10个教学改革试点区、50所试点校。	2026-12-17	primary
+S4-007	B4浙江教学环境升级	https://jyt.zj.gov.cn/art/2025/4/29/art_1532985_58943778.html	鼓励学校升级数字化教学环境和设施设备，为学生提供人工智能体验、学习、探究、实践的新型学习空间；汇聚社会力量，共同开发符合教育规律的人工智能教学系统和工具	浙江鼓励学校升级数字化教学环境并汇聚社会力量共同开发人工智能教学系统和工具，是教育装备集成商的采购窗口。	2026-12-17	primary
+S4-008	B4浙江企业人才兼授课程	https://jyt.zj.gov.cn/art/2025/4/29/art_1532985_58943778.html	引导高校、科研院所、高科技企业专业人才到中小学兼授人工智能课程、开展讲座等，丰富中小学人工智能教育资源	浙江引导高科技企业专业人才到中小学兼授人工智能课程、开展讲座。	2026-12-17	primary
+S4-009	B4浙江服务备案与进校审核	https://jyt.zj.gov.cn/art/2025/4/29/art_1532985_58943778.html	健全人工智能服务备案和进校园审核机制，强化模型安全、算法安全和内容安全管控	浙江要求健全人工智能服务备案和进校园审核机制，产品进校须通过审核。	2026-12-17	primary
+S4-010	B4浙江按用付费机制	https://jyt.zj.gov.cn/art/2025/4/29/art_1532985_58943778.html	建立“按用付费”机制，鼓励多元主体参与资源开发，构建应用生态；落实政策、加大投入，有条件地区设专项资金	浙江建立“按用付费”机制并鼓励有条件地区设立专项资金。	2026-12-17	primary
+S4-011	B6浙江教师培训安排	https://jyt.zj.gov.cn/art/2025/4/29/art_1532985_58943778.html	编制中小学及高校教师人工智能必备素养手册，研发培训课程，开展教师人工智能素养提升培训；建设教师智能研修中心	浙江编制教师人工智能必备素养手册、研发培训课程、建设教师智能研修中心。	2026-12-17	primary
+S4-012	B4浙江指导意见学段重点	https://www.zjzs.net/art/2025/11/1/art_320_11674.html	小学阶段以“感知—体验—创造”为重点，重在培养学习兴趣；初中阶段以“理解—应用—协同”为重点，重在深化理解与协同应用；高中阶段以“探究—创新—融通”为重点	《浙江省中小学人工智能通识教育指导意见》明确初中阶段以理解—应用—协同为重点、重在深化理解与协同应用。	2026-12-17	primary
+S4-013	B4浙江全体覆盖要求	https://www.zjzs.net/art/2025/11/1/art_320_11674.html	将人工智能教育有机融入信息科技、通用技术、科学、综合实践活动、劳动等课程。大力倡导项目化、跨学科学习方式，确保基础内容开足开齐，实现全体覆盖	浙江省指导意见要求人工智能教育融入相关课程、基础内容开足开齐、实现全体覆盖，未设定统一课时数。	2026-12-17	primary
+S4-014	B6浙江教师素养提升计划	https://www.zjzs.net/art/2025/11/1/art_320_11674.html	实施“浙江省中小学教师人工智能素养提升计划”，全面提高中小学教师人工智能素养能力	浙江实施中小学教师人工智能素养提升计划。	2026-12-17	primary
+S4-015	C11浙江入校产品审核	https://www.zjzs.net/art/2025/11/1/art_320_11674.html	加强对入校技术产品和服务的审核，确保应用的安全、合理、有效	浙江省指导意见要求对入校技术产品和服务进行审核。	2026-12-17	primary
+S4-016	B4浙江实验器材与实验室	https://www.zjzs.net/art/2025/11/1/art_320_11674.html	组织研发系列化实验器材与教学工具，支持学校人工智能实验室建设	浙江组织研发人工智能实验器材与教学工具、支持学校建设人工智能实验室。	2026-12-17	primary
+S4-017	B4杭州课时要求	https://www.hzzx.gov.cn/cshz/content/2025-08/25/content_9068124.htm	明确杭州中小学于9月新学期开始，各学段全面开展人工智能通识课程教育，每学年不少于10课时	杭州市自2025年9月新学期起在各学段全面开展人工智能通识课程教育，每学年不少于10课时。	2026-12-17	primary
+S4-018	B4杭州两份配套文件	https://www.hzzx.gov.cn/cshz/content/2025-08/25/content_9068124.htm	会上正式发布《杭州市中小学人工智能教育地方课程纲要（试行）》和《杭州市中小学教师人工智能素养框架（试行）》	杭州发布《中小学人工智能教育地方课程纲要（试行）》和《教师人工智能素养框架（试行）》两份文件。	2026-12-17	primary
+S4-019	B4杭州示范校与省试点校数	https://edu.hangzhou.com.cn/2025rdzt/tsAIjy/content/content_9110389.html	累计创建智慧教育示范校439所、数字教育创新校54所、浙江省人工智能教育应用试点校15所	杭州已创建智慧教育示范校439所、数字教育创新校54所、浙江省人工智能教育应用试点校15所。	2026-12-17	secondary
+S5-001	B5义务教育学校总数	http://jyt.zj.gov.cn/art/2025/4/15/art_1229266680_5495915.html	全省义务教育中小学4860所，较上年减少78所	2024年浙江省义务教育中小学共4860所。	2026-12-17	primary
+S5-002	B5浙江小学数量与在校生	http://jyt.zj.gov.cn/art/2025/4/15/art_1229266680_5495915.html	校数3075所，比上年减少69所；招生68.66万人，比上年减少9.72万人，减少12.4%；在校生414.64万人	2024年浙江小学3075所、在校生414.64万人。	2026-12-17	primary
+S5-003	B5浙江初中数量与在校生	http://jyt.zj.gov.cn/art/2025/4/15/art_1229266680_5495915.html	校数1785所，比上年减少9所；招生65.99万人，比上年增加5.86万人，增长9.7%；在校生182.82万人	2024年浙江初中1785所、在校生182.82万人。	2026-12-17	primary
+S5-004	B5义务教育专任教师	http://jyt.zj.gov.cn/art/2025/4/15/art_1229266680_5495915.html	专任教师38.19万人，增长1.4%	2024年浙江义务教育专任教师38.19万人。	2026-12-17	primary
+S5-005	B5义务教育仪器设备值	http://jyt.zj.gov.cn/art/2025/4/15/art_1229266680_5495915.html	仪器设备值276.82亿元，增长2.4%	2024年浙江义务教育学校仪器设备值276.82亿元，为教育装备采购提供市场基数。	2026-12-17	primary
+S7-001	C7公布机关与令号	https://www.cac.gov.cn/2025-03/21/c_1744174262156096.htm	国家互联网信息办公室 中华人民共和国公安部 令 第19号	《人脸识别技术应用安全管理办法》由国家互联网信息办公室、公安部以第19号令联合公布。	2026-12-17	primary
+S7-002	C7施行日期	https://www.cac.gov.cn/2025-03/21/c_1744174262156096.htm	《人脸识别技术应用安全管理办法》已经2024年9月30日国家互联网信息办公室2024年第23次室务会会议审议通过，并经公安部同意，现予公布，自2025年6月1日起施行。	《人脸识别技术应用安全管理办法》自2025年6月1日起施行。	2026-12-17	primary
+S7-003	C7适用范围	https://www.cac.gov.cn/2025-03/21/c_1744174262156096.htm	在中华人民共和国境内应用人脸识别技术处理人脸信息的活动，适用本办法。	办法适用于境内应用人脸识别技术处理人脸信息的活动。	2026-12-17	primary
+S7-004	C7未成年人监护人同意	https://www.cac.gov.cn/2025-03/21/c_1744174262156096.htm	基于个人同意处理不满十四周岁未成年人人脸信息的，应当取得未成年人的父母或者其他监护人的同意。	处理不满十四周岁未成年人人脸信息须取得其父母或其他监护人同意。	2026-12-17	primary
+S7-005	C7公共场所安装要求	https://www.cac.gov.cn/2025-03/21/c_1744174262156096.htm	在公共场所安装人脸识别设备，应当为维护公共安全所必需，依法合理确定人脸信息采集区域，并设置显著提示标识。	在公共场所安装人脸识别设备须为维护公共安全所必需并设置显著提示标识。	2026-12-17	primary
+S7-006	C7人脸信息本地存储	https://www.cac.gov.cn/2025-03/21/c_1744174262156096.htm	除法律、行政法规另有规定或者取得个人单独同意外，人脸信息应当存储于人脸识别设备内，不得通过互联网对外传输。	人脸信息原则上应存储于设备内、不得通过互联网对外传输，为本地化部署提供依据。	2026-12-17	primary
+S7-007	C7十万人备案义务	https://www.cac.gov.cn/2025-03/21/c_1744174262156096.htm	个人信息处理者应当在应用人脸识别技术处理的人脸信息存储数量达到10万人之日起30个工作日内向所在地省级以上网信部门履行备案手续。	存储人脸信息达到10万人须向网信部门履行备案手续，课程场景的样例视频远低于该阈值。	2026-12-17	primary
+S7-008	C7人脸信息定义	https://www.cac.gov.cn/2025-03/21/c_1744174262156096.htm	人脸信息，是指以电子或者其他方式记录的与已识别或者可识别的自然人有关的面部特征生物识别信息，不包括匿名化处理后的信息。	办法将人脸信息界定为与已识别或可识别自然人相关的面部特征生物识别信息。	2026-12-17	primary
+S7-009	C7影响评估义务	https://www.cac.gov.cn/2025-03/21/c_1744174262156096.htm	个人信息处理者应用人脸识别技术处理人脸信息，应当事前进行个人信息保护影响评估，并对处理情况进行记录。	应用人脸识别技术处理人脸信息须事前进行个人信息保护影响评估并记录。	2026-12-17	primary
+S8-001	C8采集学生信息告知义务	http://www.moe.gov.cn/srcsite/A02/s5911/moe_621/202106/t20210601_534640.html	学校采集学生个人信息，应当告知学生及其家长，并对所获得的学生及其家庭信息负有管理、保密义务	《未成年人学校保护规定》要求学校采集学生个人信息须告知学生及其家长并负管理与保密义务。	2026-12-17	primary
+S8-002	C8视频监控制度要求	http://www.moe.gov.cn/srcsite/A02/s5911/moe_621/202106/t20210601_534640.html	学校应当建立健全教职工与学生交往行为准则、学生宿舍安全管理规定、视频监控管理规定等制度	学校须建立健全视频监控管理规定等制度。	2026-12-17	primary
+S9-001	C9教育移动应用定义与备案范围	http://www.moe.gov.cn/srcsite/A16/s3342/201911/t20191122_409333.html	本办法所指的教育移动应用是以教职工、学生、家长为主要用户，以教育、学习为主要应用场景，服务于学校教学与管理、学生学习与生活以及家校互动等方面的互联网移动应用程序。	备案办法所称教育移动应用限指以教职工、学生、家长为主要用户的互联网移动应用程序。	2026-12-17	primary
+S10-001	C10生成式AI办法适用范围	https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm	利用生成式人工智能技术向中华人民共和国境内公众提供生成文本、图片、音频、视频等内容的服务（以下称生成式人工智能服务），适用本办法。	《生成式人工智能服务管理暂行办法》适用于向境内公众提供生成式人工智能服务的活动。	2026-12-17	primary
+S10-002	C10非公众服务排除条款	https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm	行业组织、企业、教育和科研机构、公共文化机构、有关专业机构等研发、应用生成式人工智能技术，未向境内公众提供生成式人工智能服务的，不适用本办法的规定。	教育机构等研发、应用生成式人工智能技术未向境内公众提供服务的，不适用该办法。	2026-12-17	primary
+S11-001	C11敏感数据禁输入	https://www.edu.cn/xxh/focus/zc/202505/t20250513_2667996.shtml	严禁师生在使用生成式人工智能工具时输入考试试题、个人身份信息等敏感数据，从源头上杜绝隐私泄露风险	《中小学生成式人工智能使用指南（2025年版）》严禁师生使用生成式AI工具时输入考试试题、个人身份信息等敏感数据。	2026-12-17	primary
+S11-002	C11工具白名单制度	https://www.edu.cn/xxh/focus/zc/202505/t20250513_2667996.shtml	各中小学校需建立健全生成式人工智能工具“白名单”制度，经严格审核评估，仅允许符合教育场景需求且数据安全合规的工具进入校园使用	使用指南要求学校建立生成式AI工具白名单制度，仅允许审核评估合格且数据安全合规的工具进校。	2026-12-17	primary
+S11-003	C11进校审查机制	https://www.edu.cn/xxh/focus/zc/202505/t20250513_2667996.shtml	建立严格的进校审查机制，从功能适用性、数据安全性等多维度评估引入的技术产品	使用指南要求建立进校审查机制，从功能适用性、数据安全性等维度评估引入的技术产品。	2026-12-17	primary
+S3-014	科大讯飞AI创新教育	https://edu.iflytek.com/solution/school/ai-innovative-education	人工智能教育解决方案旨在面向中小学课堂开展人工智能通识教育，培养中小学生在人工智能方面的“鉴赏力、理解力、应用力”	科大讯飞面向中小学提供人工智能通识教育解决方案AI创新教育	2026-12-17	primary
+S3-015	讯飞课程体系	https://edu.iflytek.com/solution/school/ai-innovative-education	配套人工智能教材和课程体系，构建“感知->验证->探究”三级实验体系，覆盖小、初、高学段500多个知识点体系	讯飞提供通识课程加实验室课程两套体系覆盖小学初中高中学段	2026-12-17	primary
+S3-016	讯飞师训服务	https://edu.iflytek.com/solution/school/ai-innovative-education	2项AI服务：教师培训服务+赛事及活动服务 联合西北师范大学郭绍青教授团队开发的师训课程体系	科大讯飞AI创新教育包含教师培训服务和赛事活动服务	2026-12-17	primary
+S3-017	优必选AI教育	https://www.ubtrobot.com/cn/	优必选AI教育融合优必选的尖端技术及产品，以培养AI人才为初衷，提供基础教育高职校教育两大领域的AI教育解决方案	优必选面向基础教育和职业高校教育提供AI教育解决方案	2026-12-17	primary
+S3-018	优必选渠道招募	https://www.ubtrobot.com/cn/	AI教育 基础教育 职业/高等教育 教育产品 合作伙伴招募 赛事平台	优必选AI教育板块设合作伙伴招募入口说明其经渠道伙伴进校	2026-12-17	primary
+S3-019	乐高教育AI课程包	https://education.lego.com/zh-cn	我们全新推出的面向基础教育阶段（1-9 年级）的计算机科学教学方案，以动手实践和团队协作为核心，全面激发全体学生的参与热情	乐高教育推出面向1-9年级的计算机科学与人工智能学习包	2026-12-17	primary
+S3-020	乐高渠道经销商	https://education.lego.com/zh-cn	学校和机构采购 即刻联系乐高教育本地经销商，获得符合您教学需求的高效解决方案，助力提升教学成果	乐高教育学校和机构采购通过本地经销商进行	2026-12-17	primary
+M-001	展会	https://www.ceeia.cn/news/detail_4208.htm	第89届中国教育装备展示会（以下简称“教装展”）定于2027年4月23—25日在郑州市举办	第 89 届中国教育装备展示会定于 2027 年 4 月 23 至 25 日在郑州举办，通知由中国教育装备行业协会于 2026-11-20 发布，文号中教协文〔2026〕32 号	2026-12-16T18:41:06Z	primary
+M-002	展会	https://www.ceeia.cn/news/detail_4208.htm	参展对象：凡经过工商登记合法经营并依据有效标准生产的企业均可报名参展	第 89 届教装展的参展对象必须是经工商登记的企业，个人只能作为观众参会	2026-12-16T18:41:06Z	primary
+M-003	展会	https://www.ceeia.cn/news/detail_4208.htm	展位9m²/个，特展展位4个起订	第 89 届教装展展位 9 平方米一个，特展至少订 4 个即 36 平方米	2026-12-16T18:41:06Z	primary
+M-004	展会	https://www.ceeia.cn/news/detail_4166.htm	2026年9月15日，由世界教具联合会、中国教育装备行业协会、浙江米奥兰特商务会展股份有限公司联合主办的第十二届亚洲教育装备博览会（以下简称亚教展）在杭州大会展中心开幕	第十二届亚洲教育装备博览会于 2026 年 9 月 15 日在杭州大会展中心开幕，由世界教具联合会、中国教育装备行业协会和浙江米奥兰特联合主办	2026-12-16T18:41:06Z	primary
+M-005	技术	https://docs.frigate.video/plus/	With a subscription, 12 model trainings to fine tune your model per year are included.	Frigate 官方文档写明订阅每年包含 12 次模型微调训练；官方文档页面里没有价格原文	2026-12-16T18:41:06Z	primary
+S3-021	威盛创造栗	https://ideali.viaedu.com.cn	依托威盛芯片级技术，打造软硬件一体的 AI 教学装备与全学段课程体系，服务全国数千所学校	威盛创造栗提供软硬件一体的AI教学装备与全学段课程体系已服务数千所学校	2026-12-17	primary
+S3-022	创造栗硬件绑定	https://ideali.viaedu.com.cn	软硬件一体化，覆盖课堂教学、实验室建设与竞赛训练	创造栗产品方案为软硬件一体化并覆盖课堂实验室竞赛场景	2026-12-17	primary
+S3-023	大疆教育停售	https://www.dji.com/cn/products/steam	Tello edu、机甲大师 RoboMaster EP、AI 人工智能套件、大疆教育平台以及 AI 场景化教育解决方案已于 2023 年 12 月 31 日正式停止售卖	大疆Tello edu、RoboMaster EP、AI人工智能套件及AI场景化教育解决方案已于2023年12月31日停售	2026-12-17	primary
+S3-024	大疆AI教育套件	https://www.dji.com/cn/products/steam	DJI AI 人工智能教育套件，专为中小学人工智能课堂教学打造。它提供一站式学习平台、配套课程、赛事支持和强大的拓展能力	大疆DJI AI人工智能教育套件面向中小学AI课堂教学提供平台课程与赛事支持	2026-12-17	primary
+S3-026	行空板官方价格	https://www.dfrobot.com.cn/goods-3404.html	免运费商品，不计入配送费用。 价格： ￥599.00 品牌 UNIHIKER 货号 DFR0706 行空板M10	DFRobot蘑菇云科创教育行空板M10官方商城单价599元	2026-12-17	primary
+S3-027	行空板K10价格	https://www.dfrobot.com.cn/category-307.html	行空板K10 AI智能体编程主板，支持ESP-Claw/De... ￥188.00	DFRobot行空板K10带摄像头AI主板官方商城单价188元	2026-12-17	primary
+S3-028	Makeblock经销模式	https://tech.sina.cn/2019-12-16/detail-iihnzhfz6205905.d.html	Makeblock的大部分收入来源于中小学对于产品及服务的购买。过去，这家公司的经销商往往通过和学校或当地教育部门来达成协议	Makeblock收入主要来自中小学采购且历史上通过经销商与学校达成协议进校	2026-12-17	secondary
+S3-029	Makeblock商业模式	https://tech.sina.cn/2019-12-16/detail-iihnzhfz6205905.d.html	只有硬件、内容与服务配套，才会是STEAM教育行业一个可持续的商业模式	Makeblock认为STEAM教育可持续商业模式需要硬件内容服务配套	2026-12-17	secondary
+S3-030	腾讯AI教育方案	https://cloud.tencent.com/solution/tyai	构建面向全国中小学校师生，以人工智能课程教学为核心的解决方案，助力青少年人工智能教育的发展	腾讯云提供面向全国中小学的青少年人工智能教育解决方案	2026-12-17	primary
+S3-031	腾讯方案含师训	https://cloud.tencent.com/solution/tyai	腾讯云青少年人工智能教育方案提供包含体系化课程资源、人工智能教学平台、编程工具、3D虚拟仿真引擎、师资培训、活动服务等内容	腾讯云AI教育方案包含体系化课程教学平台师资培训与活动服务	2026-12-17	primary
+S3-032	腾讯广州案例	https://cloud.tencent.com/solution/tyai	支撑全市1500多所学校常态化开展人工智能教育，并联合高校团队开展师资培训和教研活动	腾讯平台支撑广州市1500多所学校常态化开展人工智能教育	2026-12-17	primary
+S3-033	腾讯硬件开放	https://cloud.tencent.com/solution/tyai	已对接如Arduino，Microbit、掌控板，机械臂等主流二十多种品牌的各型号硬件	腾讯AI教育平台对接二十多种主流品牌硬件而非绑定自家硬件	2026-12-17	primary
+S5-006	劳务报酬并入综合所得年度汇算	https://fgk.chinatax.gov.cn/zcfgk/c100009/c5193028/content.html	居民个人取得综合所得，按年计算个人所得税；有扣缴义务人的，由扣缴义务人按月或者按次预扣预缴税款	个人所得税法第十一条：居民个人综合所得按年计算，预扣预缴，次年3月1日至6月30日办理汇算清缴，劳务报酬属综合所得	2026-12-16	primary
+S5-007	劳务报酬收入额减除20%费用	https://fgk.chinatax.gov.cn/zcfgk/c100009/c5193028/content.html	劳务报酬所得、稿酬所得、特许权使用费所得以收入减除百分之二十的费用后的余额为收入额	个人所得税法第六条：劳务报酬所得以收入减除百分之二十的费用后的余额为收入额	2026-12-16	primary
+S5-008	经营所得税率5%至35%	https://fgk.chinatax.gov.cn/zcfgk/c100009/c5193028/content.html	经营所得，适用百分之五至百分之三十五的超额累进税率（税率表附后）	个人所得税法第三条：经营所得适用百分之五至百分之三十五的超额累进税率	2026-12-16	primary
+S5-009	经营所得税率表二五档	https://czj.gz.gov.cn/zwgk/zfxxgkml/czyjs/jsjfxx/content/post_4466375.html	1 不超过30000元的 5 2 超过30000元至90000元的部分 10 3 超过90000元至300000元的部分 20	个税法附表税率表二（经营所得适用）五档：3万以下5%、3-9万10%、9-30万20%、30-50万30%、50万以上35%	2026-12-16	primary
+S5-010	个体工商户200万减半征收	https://fgk.chinatax.gov.cn/zcfgk/c102416/c5210453/content.html	自2023年1月1日至2027年12月31日，对个体工商户年应纳税所得额不超过200万元的部分，减半征收个人所得税	财政部税务总局公告2023年第12号：2023年1月1日至2027年12月31日个体工商户年应纳税所得额不超过200万元部分减半征收个税，可叠加其他优惠	2026-12-16	primary
+S5-011	小规模纳税人自开专票其他个人除外	https://shanghai.chinatax.gov.cn/zcfw/zcfgk/zzs/201910/t448187.html	增值税小规模纳税人（其他个人除外）发生增值税应税行为，需要开具增值税专用发票的，可以自愿使用增值税发票管理系统自行开具	国家税务总局公告2019年第33号：小规模纳税人（其他个人除外）可自愿自行开具增值税专用发票，2020年2月1日起施行	2026-12-16	primary
+S5-012	自然人可申请代开发票	https://fgk.chinatax.gov.cn/zcfgk/c100010/c5195084/content.html	需要临时使用发票的单位和个人，可以凭购销商品、提供或者接受服务以及从事其他经营活动的书面证明、经办人身份证明，直接向经营地税务机关申请代开发票	发票管理办法第十六条：需要临时使用发票的单位和个人可凭书面证明和经办人身份证明直接向经营地税务机关申请代开发票，应缴税款的先征税款再开票	2026-12-16	primary
+S5-013	增值税法起征点免税条款	https://shanghai.chinatax.gov.cn/sjtax/ztzl/yshj/ldjj/202412/t474700.html	小规模纳税人发生应税交易，销售额未达到起征点的，免征增值税；达到起征点的，依照本法规定全额计算缴纳增值税	增值税法（2026年1月1日施行）第二十三条：小规模纳税人销售额未达起征点免征增值税，起征点标准由国务院规定	2026-12-16	primary
+S5-014	民促法适用范围	http://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202204/t20220421_620261.html	国家机构以外的社会组织或者个人，利用非国家财政性经费，面向社会举办学校及其他教育机构的活动，适用本法	民办教育促进法第二条适用范围：国家机构以外的社会组织或个人利用非国家财政性经费面向社会举办学校及其他教育机构的活动，B2B课程供应不属举办学校	2026-12-16	primary
+S5-015	校外培训处罚办法适用范围	http://www.moe.gov.cn/srcsite/A02/s5911/moe_621/202309/t20230912_1079788.html	自然人、法人或者其他组织面向社会招收3周岁以上学龄前儿童、中小学生，违法开展校外培训，应当给予行政处罚的，适用本办法	教育部令第53号第二条：校外培训行政处罚适用于面向社会招收3周岁以上学龄前儿童、中小学生违法开展校外培训的行为，不直接面向学生不属此范围	2026-12-16	primary
+S5-016	校外培训机构从业人员定义范围	http://www.moe.gov.cn/srcsite/A29/202109/t20210914_562912.html	校外培训机构从业人员是指按规定面向中小学生及3周岁以上学龄前儿童开展校外培训的机构中的工作人员	教监管厅函〔2021〕9号第二条：从业人员指面向中小学生及3周岁以上学龄前儿童开展校外培训的机构中的工作人员，仅为教师培训不属此定义	2026-12-16	primary
+S5-017	校外培训机构教学人员资格要求	http://www.moe.gov.cn/srcsite/A29/202109/t20210914_562912.html	从事按照学科类管理培训的须具备相应教师资格证书，从事按照非学科类管理培训的须具备相应的职业（专业）能力证明	教监管厅函〔2021〕9号第四条：学科类培训教学教研人员须教师资格证，非学科类须职业（专业）能力证明；此要求适用于面向学生的培训机构	2026-12-16	primary
+S5-018	个体工商户登记法定时限	https://www.mee.gov.cn/zcwj/gwywj/202108/t20210824_860263.shtml	对申请材料齐全、符合法定形式的予以确认并当场登记。不能当场登记的，应当在3个工作日内予以登记	市场主体登记管理条例第十九条：申请材料齐全符合法定形式的予以确认并当场登记，不能当场登记的3个工作日内登记，复杂情形可再延3个工作日	2026-12-16	primary
+S5-019	按次纳税人申报期限	https://xzfg.moj.gov.cn/front/law/detail?LawID=1791	按次纳税的纳税人，销售额达到起征点的，应当自纳税义务发生之日起至次年6月30日前申报纳税	增值税法实施条例（国务院令第826号）第四十四条：按次纳税的纳税人销售额达到起征点的应自纳税义务发生之日起至次年6月30日前申报纳税	2026-12-16	primary
+S3-034	福州钱塘AI设备成交	https://www.gl.gov.cn/xjwz/zwgkml/zdlyxxgk/zfcg/zhbgg/zbgg_jyj/202010/t20201030_3582742.htm	总成交金额：29.6万元（人民币）	福州市钱塘小学人工智能教学设备采购项目2020年成交金额29.6万元	2026-12-17	primary
+S3-035	东北师大教师网络培训	https://publish.nenu.edu.cn/info/1065/2119.htm	采购范围： 2000 名学员每人 50 学时的网络培训服务和 3 天集中培训支持服务	东北师大中小学教师网络培训综合服务88万元含2000名学员每人50学时折合每人440元	2026-12-17	primary
+S3-036	德州学院AI通识平台	https://www.dzu.edu.cn/info/1103/8931.htm	中标（成交）金额：（可填写下浮率、折扣率或费率）： 59.4万元	德州学院人工智能通识课程教学实践平台服务项目成交金额59.4万元	2026-12-17	primary
+S3-037	青海大学AI教学系统	https://www.qhu.edu.cn/tzgg/84cdd19ccf314d2e9a943519be2349d3.htm	采购预算控制额度 49.8万元 成交金额 49.75 万元	青海大学AI教学系统服务项目单一来源成交金额49.75万元	2026-12-17	primary
+S3-038	华东师大课程平台	https://cgxx.ecnu.edu.cn/jgggfw/2310.chtml	成交供应商名称：中教华影数字服务股份有限公司 成交金额：人民币 27.2 万元	华东师大课程管理平台项目成交金额27.2万元中教华影中标	2026-12-17	primary
+S3-039	余杭AI教育项目总价	https://www.jiemodui.com/N/139581.html	初中智慧课堂服务的中标金额约1.53亿元，高中智慧课堂服务4763.6万元，循证教研服务384.88万元，批阅机试点服务623.8万元，人工智能教育迭代升级工程建设3618.37万元	杭州余杭区2026年AI赋能教育项目六标段成交总额约3.06亿元	2026-12-17	secondary
+S3-040	余杭AI教育器材	https://www.jiemodui.com/N/139581.html	专项补充适配的人工智能通识教育课程器材，同时为5所新建学校三四年级配齐人工智能通识教育课程器材与学生竞赛专用器材	余杭区为小学低龄段和新建学校采购人工智能通识教育课程器材与竞赛器材	2026-12-17	secondary
+S3-041	婺城讯飞大单	https://www.jiemodui.com/N/139581.html	包括2025年9月成交额为3.8亿元的金华市婺城区“婺城数智未来”新型基础设施建设项目	讯飞智元2025年9月成交金华婺城区数智未来项目金额3.8亿元	2026-12-17	secondary
+S3-042	课程服务报价结构	https://www.bjsdfz.com/show-31-3627-1.html	原则上应说明课程课时费、材料费、设备使用费、软件或平台使用费以及其他可能产生的相关费用	北师大附中AI通识课程服务询价要求按课时费材料费设备费平台费报价	2026-12-17	primary
+S3-043	浙江培训费定额	https://jcc.wmu.edu.cn/info/1167/3987.htm	二类培训 340 130 50 30 550	浙江省二类培训综合定额标准为每人每天550元	2026-12-17	primary
+S3-044	浙江讲课费标准	https://jcc.wmu.edu.cn/info/1167/3987.htm	副高级技术职称专业人员每学时最高不超过500元；正高级技术职称专业人员每学时最高不超过1000元	浙江省级培训讲课费标准副高每学时500元正高每学时1000元为上限	2026-12-17	primary
+S3-045	讲课费半天学时	https://jcc.wmu.edu.cn/info/1167/3987.htm	讲课费按实际发生的学时计算，每半天最多按4学时计算。	浙江规定讲课费每半天最多按4学时计算	2026-12-17	primary
+S3-046	AI+教育行动计划	http://www.moe.gov.cn/srcsite/A16/s3342/202604/t20260410_1433240.html	加快普及中小学生的人工智能教育。持续完善《中小学人工智能通识教育指南》，开齐开足开好人工智能相关课程	教育部等五部门2026年行动计划要求开齐开足开好中小学人工智能相关课程	2026-12-17	primary
+S3-047	AI融入课后服务	http://www.moe.gov.cn/srcsite/A16/s3342/202604/t20260410_1433240.html	推动人工智能教育融入课后服务、研学实践等环节。坚持科技教育与人文教育相结合	国家行动计划推动人工智能教育融入课后服务和研学实践环节	2026-12-17	primary
+S5-020	自然人属民事主体	http://gongbao.court.gov.cn/Details/51eb6750b8361f79be8f90d09bc202.html	民法调整平等主体的自然人、法人和非法人组织之间的人身关系和财产关系	民法典第二条：民法调整平等主体的自然人、法人和非法人组织之间的人身关系和财产关系，自然人属民事主体可签订服务合同	2026-12-16	primary
+S5-022	民事法律行为有效要件	http://gongbao.court.gov.cn/Details/51eb6750b8361f79be8f90d09bc202.html	具备下列条件的民事法律行为有效： （一）行为人具有相应的民事行为能力； （二）意思表示真实； （三）不违反法律、行政法规的强制性规定，不违背公序良俗	民法典第一百四十三条：具备相应民事行为能力、意思表示真实、不违反强制性规定不违背公序良俗的民事法律行为有效	2026-12-16	primary
+S5-023	浙江个体工商户登记入口	https://gswsdj.zjzwfw.gov.cn/entrance.html	浙江省企业登记全程电子化登记平台（浙江企业在线）	浙江省企业登记全程电子化登记平台依托浙江政务服务网统一认证，为个体工商户等提供在线登记入口	2026-12-16	primary
+S3-049	掌控板定位	https://www.mpython.cn/	掌控板是一款国产教学用开源硬件，反应一线教学需求，适用新课标、迎接新课改，为信息科技教育而生	掌控板是面向信息科技新课标教学的国产开源硬件	2026-12-17	primary
+S3-050	掌控板教材覆盖	https://www.mpython.cn/	掌控板陆续被编入30多本中小学信息科技教材，走进全国各地中小学课堂	掌控板已被编入30多本中小学信息科技教材	2026-12-17	primary
+S3-051	杭州AI课时要求	http://zj.people.com.cn/n2/2025/1216/c186327-41443677.html	杭州将人工智能通识课程纳入中小学各学段地方课程，明确每学年授课不少于10课时	杭州要求AI通识课纳入各学段地方课程且每学年不少于10课时	2026-12-17	secondary
+S3-052	温州AI行动计划	http://zj.people.com.cn/n2/2025/1216/c186327-41443677.html	温州启动“人工智能+教育”三年行动计划	温州已启动人工智能+教育三年行动计划	2026-12-17	secondary
+S3-053	学校采购双师课	http://zj.people.com.cn/n2/2025/1216/c186327-41443677.html	学校最终选择引入双师课程，快速推进教学落地。“这种方式有效解决了教师难以快速上手的问题	杭州小学通过采购双师课程解决教师AI素养不足问题	2026-12-17	secondary
+S3-054	AI课程痛点	http://zj.people.com.cn/n2/2025/1216/c186327-41443677.html	师资专业能力、课程内容设计、硬件资源等问题成为制约课程质量的关键	师资课程内容硬件资源是制约AI通识课质量的关键问题	2026-12-17	secondary
+S3-055	义务教育规模	http://www.moe.gov.cn/jyb_sjzl/sjzl_fztjgb/202506/t20250611_1193760.html	义务教育阶段 [10] 招生3465.39万人，在校生15970.54万人，专任教师1073.89万人	2024年全国义务教育阶段在校生1.6亿人专任教师1073.89万人	2026-12-17	primary
+S3-056	余杭循证教研公告	https://www.ggzy.gov.cn/information/deal/html/a/330000/0201/20260830/11a7827a1b1ca47bb6d84308705dc339.html	天阳建设管理有限公司关于余杭区人工智能赋能教育高质量发展项目（循证教研服务）中标(成交)结果公告 2026-09-22	全国公共资源交易平台公示余杭区AI赋能教育项目循证教研服务中标结果2026年9月22日	2026-12-17	primary
+S3-057	乐高授权经销政策	https://legoeducation.cn/zh-cn/shop/find-reseller	乐高®教育产品均通过 乐高®教育授权经销商进行销售。 具备扎实的教育专业背景，能精准把握当地课程标准 能够提供专业培训、部署实施及售后支持服务	乐高教育产品全部通过授权经销商销售且要求经销商提供培训部署售后支持	2026-12-17	primary
+S3-058	乐高中国经销商	https://legoeducation.cn/zh-cn/shop/find-reseller	上海璞康实业有限公司 中国 le@pooksh.com +86 021-56570237 前往经销商网站 欣欣相融教育科技（北京）有限公司	乐高教育中国区授权经销商包括上海璞康和欣欣相融教育科技	2026-12-17	primary
+S5-024	自然人属于小规模纳税人	https://xzfg.moj.gov.cn/front/law/detail?LawID=1791	自然人属于小规模纳税人	增值税法实施条例（国务院令第826号）第七条明确自然人属于小规模纳税人，故自然人代开发票可适用小规模纳税人起征点及1%征收率优惠	2026-12-16	primary
+S5-025	代开发票书面证明定义	https://shanghai.chinatax.gov.cn/zcfw/zcfgk/swzsgl/202402/t470479.html	《办法》第十六条所称书面证明是指有关业务合同、协议或者税务机关认可的其他资料	2024年修订发票管理办法实施细则（总局令56号，全文有效）第二十条：代开发票所需书面证明指业务合同、协议或税务机关认可的其他资料	2026-12-16	primary
+S5-026	个体工商户向经营场所所在地登记机关登记	https://www.gov.cn/gongbao/2025/issue_12206/202508/content_7035427.html	个体工商户登记管理规定 （2025年5月19日经市场监管总局第9次局务会议通过 2025年6月3日市 场监管总局令第103号公布 自2025年7月15日起施行）	个体工商户登记管理规定（总局令103号，2025年7月15日施行）要求个体工商户向经营场所所在地登记机关申请设立登记	2026-12-16	primary
+S5-027	代开增值税普票办理时限	http://banshi.beijing.gov.cn/pubtask/task/1/110101000000/529df585-44e4-43b1-a821-5761268b4ab5.html	0 到现场次数 0工作日 法定办结时限 0工作日 承诺办结时限	北京市政务服务网代开增值税普通发票办事指南：法定办结时限0工作日、承诺办结时限0工作日，为即办件（浙江以当地指南为准）	2026-12-16	primary
+S5-128	小规模纳税人月10万免税	https://fgk.chinatax.gov.cn/zcfgk/c102416/c5210457/content.html	对月销售额10万元以下（含本数）的增值税小规模纳税人，免征增值税	现行月销售额10万元以下小规模纳税人免征增值税政策出自财政部税务总局公告2023年第19号，执行至2027年12月31日	2026-12-16	primary
+S5-129	自然人按次纳税起征点适用	https://fgk.chinatax.gov.cn/zcfgk/c100012/c5247426/content.html	自然人发生应税交易，除本公告第二条外，应当实行按次纳税，销售额达到起征点的	国家税务总局公告2026年第4号规定自然人一般按次纳税，销售额达到起征点由税务机关在代开发票时征收增值税，自2026年1月1日施行	2026-12-16	primary
+S5-130	按次起征点1000元与月10万起征点	https://fgk.chinatax.gov.cn/zcfgk/c102416/c5247434/content.html	按次纳税的，起征点为每次（日）销售额1000元	财政部税务总局公告2026年第10号规定2026年1月1日至2027年12月31日起征点为月销售额10万元或每次（日）销售额1000元	2026-12-16	primary
+S5-131	小规模纳税人减按1%征收率	https://fgk.chinatax.gov.cn/zcfgk/c102416/c5247434/content.html	小规模纳税人发生除销售、出租不动产或者转让土地使用权之外的增值税应税交易，依照3%征收率减按1%征收率征收增值税	财政部税务总局公告2026年第10号规定2026至2027年小规模纳税人3%征收率应税交易减按1%征收	2026-12-16	primary
+S5-132	劳务报酬三档预扣率	https://fgk.chinatax.gov.cn/zcfgk/c100015/c5200946/content.html	1 不超过20000元的 20 0 2 超过20000元至50000元的部分 30 2000 3 超过50000元的部分 40 7000	国家税务总局公告2018年第61号预扣率表二规定劳务报酬预扣率为20%、30%、40%三档，速算扣除数0、2000、7000	2026-12-16	primary
+S4-201	frigate版本	https://api.github.com/repos/blakeblackshear/frigate/releases/latest	"tag_name":"v0.18.4"	Frigate 官方最新稳定版为 0.18.4（2026-12-06 发布），课程写的 0.18.x 为当前版本线	2026-12-16	primary
+S4-202	frigate许可证	https://raw.githubusercontent.com/blakeblackshear/frigate/master/LICENSE	Permission is hereby granted, free of charge, to any person obtaining a copy of this software	Frigate 源码采用 MIT 许可证，允许免费使用、复制、修改、再分发（含商用场景）	2026-12-16	primary
+S4-203	frigate许可证义务	https://raw.githubusercontent.com/blakeblackshear/frigate/master/LICENSE	The above copyright notice and this permission notice shall be included in all copies	MIT 条款要求在所有副本或重要部分中保留版权与许可声明	2026-12-16	primary
+S4-204	frigate检测器	https://docs.frigate.video/frigate/hardware/	Frigate supports multiple different detectors that work on different types of hardware	Frigate 官方文档列出多种检测器（Hailo、Coral、OpenVINO、Nvidia、RKNN 等）	2026-12-16	primary
+S4-205	frigate-hailo支持	https://docs.frigate.video/frigate/hardware/	Frigate supports both the Hailo-8 and Hailo-8L AI Acceleration Modules	Frigate 支持 Hailo-8 与 Hailo-8L AI 加速模块	2026-12-16	primary
+S4-206	frigate-树莓派AIKit	https://docs.frigate.video/frigate/hardware/	including the Raspberry Pi 5 with the PCIe hat from the AI kit	Hailo 检测器覆盖树莓派 5 AI Kit 的 PCIe HAT	2026-12-16	primary
+S4-207	frigate-coral能力	https://docs.frigate.video/frigate/hardware/	A single Coral can handle many cameras using the default model	官方说明单个 Coral 可用默认模型支撑多路摄像头	2026-12-16	primary
+S4-208	frigate-coral推荐	https://docs.frigate.video/frigate/hardware/	The Coral is no longer recommended for new Frigate installations	官方已不再推荐在新装 Frigate 中使用 Coral，方案不应选 Coral	2026-12-16	primary
+S4-209	frigate-主机要求	https://docs.frigate.video/frigate/hardware/	Anything with an Intel CPU (with AVX + AVX2 instructions) and capable of running Debian	任意带 AVX+AVX2 的 Intel CPU 并能跑 Debian 的主机即可运行 Frigate	2026-12-16	primary
+S4-210	frigate-N100能力	https://docs.frigate.video/frigate/hardware/	Can run object detection on several 1080p cameras with low-medium activity	官方描述 Beelink EQ13（N100）可对数路 1080p 摄像头做低中强度活动检测	2026-12-16	primary
+S4-211	frigate-EQ14警告	https://docs.frigate.video/frigate/hardware/	The Beelink EQ14 has some known compatibility issues, so you should avoid that model for now	官方提醒 Beelink EQ14 存在已知兼容性问题，应避开该型号	2026-12-16	primary
+S4-212	frigate-N100-openvino	https://docs.frigate.video/frigate/hardware/	Intel N100 ~ 15 ms s-320: 30 ms 320: ~ 25 ms Can only run one detector instance	OpenVINO 性能表显示 Intel N100 只能跑一个检测器实例	2026-12-16	primary
+S4-213	frigate-纯CPU	https://docs.frigate.video/configuration/object_detectors/	Use a CPU to run tflite model, this is not recommended	官方不建议用纯 CPU 跑 tflite 检测，多数情况应改用 OpenVINO CPU 模式	2026-12-16	primary
+S4-214	frigate-检测器混用	https://docs.frigate.video/configuration/object_detectors/	Multiple detectors can not be mixed for object detection	对象检测不能同时混用多个检测器（如 OpenVINO 与 Coral）	2026-12-16	primary
+S4-215	frigate-多摄像头	https://docs.frigate.video/configuration/object_detectors/	When using many cameras one detector may not be enough to keep up	摄像头多时一个检测器可能不够，可定义多个检测器实例	2026-12-16	primary
+S4-216	frigate-安装方式	https://docs.frigate.video/frigate/installation/	Frigate is a Docker container that can be run on any Docker host	Frigate 以 Docker 容器方式安装，可运行于任何 Docker 主机	2026-12-16	primary
+S4-217	frigate-AIKit安装	https://docs.frigate.video/frigate/installation/	which then interfaces with the Raspberry Pi 5 as part of the AI Kit	AI Kit 的 M.2 卡经 PCIe 载板接入树莓派 5	2026-12-16	primary
+S4-218	frigate-RTSP输入	https://docs.frigate.video/configuration/cameras/	Choose Other to enter a custom RTSP URL directly	添加相机可直接输入自定义 RTSP 地址（模拟相机用 RTSP 流即可接入）	2026-12-16	primary
+S4-219	frigate-go2rtc重流	https://docs.frigate.video/configuration/cameras/	Frigate uses the rtsp://127.0.0.1:8554/<stream> path and preset-rtsp-restream input args	检测流可走 go2rtc 本机 8554 端口的 RTSP 重流	2026-12-16	primary
+S4-220	frigate-流类型	https://docs.frigate.video/configuration/go2rtc/	Note that go2rtc supports many different stream types, not just rtsp	go2rtc 支持多种流类型而不仅是 RTSP，可承载文件/模拟源	2026-12-16	primary
+S4-221	go2rtc-exec源	https://raw.githubusercontent.com/AlexxIT/go2rtc/master/README.md	You can run an external application (`ffmpeg`, `gstreamer`, `rpicam`, etc.)	go2rtc 的 exec 源可运行 ffmpeg 等外部程序并把输出当媒体流（文件循环推流可行）	2026-12-16	primary
+S4-222	mediamtx服务器	https://raw.githubusercontent.com/bluenviron/mediamtx/main/README.md	publish, read, proxy, record and playback real-time video and audio streams	MediaMTX 是零依赖流媒体服务器/代理，可发布、读取、代理与录制实时音视频流	2026-12-16	primary
+S4-223	mediamtx-ffmpeg发布	https://raw.githubusercontent.com/bluenviron/mediamtx/main/README.md	to the server with Media-over-QUIC, SRT, WebRTC, RTSP, RTMP, HLS, MPEG-TS, RTP, using FFmpeg	MediaMTX 支持用 FFmpeg 向服务器发布 RTSP 等协议流（模拟相机源做法）	2026-12-16	primary
+S4-224	frigate-内置标签	https://docs.frigate.video/configuration/objects/	Frigate includes the object labels listed below from the Google Coral test data	Frigate 内置对象标签来自 Google Coral 测试数据（COCO 类）	2026-12-16	primary
+S4-225	frigate-类别清单	https://docs.frigate.video/configuration/objects/	bench bird cat dog horse sheep cow elephant bear zebra giraffe	内置标签含 bird/cat/dog/person 等行人、宠物、鸟类类别，课程所需类别开箱可用	2026-12-16	primary
+S4-226	frigate-默认跟踪	https://docs.frigate.video/configuration/objects/	person is the only tracked object by default	默认只跟踪 person，检测猫、鸟需在 objects.track 中加配置	2026-12-16	primary
+S4-227	frigate-对象过滤	https://docs.frigate.video/configuration/objects/	Object filters help reduce false positives by constraining the size, shape	对象过滤器通过限制尺寸、形状与置信度阈值减少误报（课程调阈值依据）	2026-12-16	primary
+S4-228	frigate-区域	https://docs.frigate.video/configuration/zones/	Zones allow you to define a specific area of the frame and apply additional filters	Zones 可在画面中定义区域并按区域过滤对象（课程调区域依据）	2026-12-16	primary
+S4-229	docker离线导出	https://docs.docker.com/reference/cli/docker/image/save/	Produces a tarred repository to the standard output stream	docker save 把镜像（含所有层与标签）导出为 tar 归档到标准输出	2026-12-16	primary
+S4-230	docker离线备份	https://docs.docker.com/reference/cli/docker/image/save/	Create a backup that can then be used with docker load	官方示例确认 docker save 生成备份供 docker load 使用（离线安装流程成立）	2026-12-16	primary
+S4-231	docker离线导入	https://docs.docker.com/reference/cli/docker/image/load/	Load an image or repository from a tar archive	docker load 从 tar 归档（可 gzip/bzip2/xz/zstd 压缩）恢复镜像与标签	2026-12-16	primary
+S4-233	pi5电源要求	https://www.raspberrypi.com/products/raspberry-pi-5/	We recommend a high-quality 5V 5A USB-C power supply	官方建议 Pi 5 配高质量 5V 5A USB-C 电源（27W 官方电源）	2026-12-16	primary
+S4-234	pi5供货	https://www.raspberrypi.com/products/raspberry-pi-5/	Raspberry Pi 5 will remain in production until at least January 2036	Raspberry Pi 5 官方承诺至少生产到 2036 年 1 月	2026-12-16	primary
+S4-235	aihat官方价格	https://www.raspberrypi.com/products/ai-hat/	Available now from $70	官方 AI HAT+ 页面标价从 $70 起（USD）	2026-12-16	primary
+S4-236	aihat规格	https://www.raspberrypi.com/products/ai-hat/	Hailo-8 or Hailo-8L accelerator offering 26 TOPS or 13 TOPS inferencing performance respectively	AI HAT+ 有 Hailo-8L 13 TOPS 与 Hailo-8 26 TOPS 两档	2026-12-16	primary
+S4-237	aikit停产	https://www.raspberrypi.com/products/ai-kit/	The Raspberry Pi AI Kit is no longer in production	AI Kit 已停产，官方要求新客户改购 AI HAT+（课程成本表需改用 AI HAT+）	2026-12-16	primary
+S4-238	pi5-8gb商品页	https://www.pishop.us/product/raspberry-pi-5-8gb/	Raspberry Pi 5/8GB (2 reviews)	PiShop US（官方授权经销商）在售 Raspberry Pi 5/8GB	2026-12-16	primary
+S4-239	pi5-8gb价格	https://www.pishop.us/product/raspberry-pi-5-8gb/	Comments Required $175.00 Brand Raspberry Pi SKU: 8GB-9028	PiShop US 现售 Pi 5 8GB $175.00（USD，2026-12-17）	2026-12-16	primary
+S4-240	pi5-4gb商品页	https://www.pishop.us/product/raspberry-pi-5-4gb/	Raspberry Pi 5/4GB (1 review)	PiShop US 在售 Raspberry Pi 5/4GB	2026-12-16	primary
+S4-241	pi5-4gb价格	https://www.pishop.us/product/raspberry-pi-5-4gb/	Comments Required $110.00 Brand Raspberry Pi SKU: 4GB-9024	PiShop US 现售 Pi 5 4GB $110.00（USD，2026-12-17）	2026-12-16	primary
+S4-242	aihat13商品页	https://www.pishop.us/product/raspberry-pi-ai-hat-13-tops/	Raspberry Pi AI HAT+ 13 TOPS (No reviews yet)	PiShop US 在售 Raspberry Pi AI HAT+ 13 TOPS（Hailo-8L）	2026-12-16	primary
+S4-243	aihat13价格	https://www.pishop.us/product/raspberry-pi-ai-hat-13-tops/	Comments Required $76.95 Brand Raspberry Pi SKU: 1129-1	PiShop US 现售 AI HAT+ 13 TOPS $76.95（USD，2026-12-17）	2026-12-16	primary
+S4-244	aihat26商品页	https://www.pishop.us/product/raspberry-pi-ai-hat-26-tops/	Raspberry Pi AI HAT+ 26 TOPS (No reviews yet)	PiShop US 在售 Raspberry Pi AI HAT+ 26 TOPS（Hailo-8）	2026-12-16	primary
+S4-245	aihat26价格	https://www.pishop.us/product/raspberry-pi-ai-hat-26-tops/	Comments Required $119.95 Brand Raspberry Pi SKU: 1243-1	PiShop US 现售 AI HAT+ 26 TOPS $119.95（USD，2026-12-17）	2026-12-16	primary
+S4-246	pi5电源商品页	https://www.pishop.us/product/usb-c-pd-power-supply-for-raspberry-pi-5-27w-etl-listed/	PiShop USB-C PD Power Supply for Raspberry Pi 5, 27W, ETL Listed	PiShop US 在售 Pi 5 用 27W USB-C PD 电源（ETL 认证）	2026-12-16	primary
+S4-247	pi5电源价格	https://www.pishop.us/product/usb-c-pd-power-supply-for-raspberry-pi-5-27w-etl-listed/	Comments Required $11.95 Brand PiShop SKU: 492-2	PiShop US 现售 27W 电源 $11.95（USD，2026-12-17）	2026-12-16	primary
+S4-248	pi5存储卡商品页	https://www.pishop.us/product/raspberry-pi-sd-card-64gb/	Raspberry Pi Official Raspberry Pi microSD Card, A2, V30, 64GB - BLANK	PiShop US 在售官方认证 64GB microSD 卡（A2 V30）	2026-12-16	primary
+S4-249	pi5存储卡价格	https://www.pishop.us/product/raspberry-pi-sd-card-64gb/	Comments Required $30.95 Brand Raspberry Pi SKU: 274-1	PiShop US 现售官方 64GB microSD $30.95（USD，2026-12-17）	2026-12-16	primary
+S4-250	pi5散热器价格	https://www.pishop.us/product/raspberry-pi-active-cooler/	Comments Required $12.95 Brand Raspberry Pi SKU: 374-1	PiShop US 现售官方主动散热器 $12.95（USD，2026-12-17）	2026-12-16	primary
+S4-251	n100主机价格	https://www.gmktec.com/products/nucbox-g3-most-cost-effective-mini-pc-with-intel-n100-processor	Regular price $299.99 Sale price $299.99 Regular price ~~$169.99~~	GMKtec 官方店 NucBox G3（N100）8GB+256GB 现售 $299.99，页面另有 $169.99 划线价	2026-12-16	primary
+S4-252	n100主机起价	https://www.gmktec.com/products/nucbox-g3-most-cost-effective-mini-pc-with-intel-n100-processor	Regular price From $169.99 Sale price From $169.99	商品对比表显示 NucBox G3 起价 $169.99（准系统档）	2026-12-16	primary
+S4-255	涨价提示	https://www.gmktec.com/products/nucbox-g3-most-cost-effective-mini-pc-with-intel-n100-processor	Price increase coming soon — order now to lock in the current price!	GMKtec 官方店横幅提示即将涨价	2026-12-16	primary
+S4-257	usb摄像头c270	https://www.logitech.com/en-us/shop/p/c270-hd-webcam.960-001063	C270 HD Webcam gives you sharp, smooth conference calls (720p/30fps)	罗技官方 C270 为 720p/30fps USB 摄像头	2026-12-16	primary
+S4-258	usb摄像头c270价格	https://www.logitech.com/en-us/shop/p/c270-hd-webcam.960-001063	$29.99 Color Dark Grey In stock. Ready to ship	罗技官方店 C270 现售 $29.99，有现货（USD）	2026-12-16	primary
+S4-259	usb摄像头c920s价格	https://www.logitech.com/en-us/shop/p/c920s-pro-hd-webcam	Full 1080p HD video calls with privacy shutter 328 $54.99 $69.99 21% off	罗技官方店 C920s（1080p）现售 $54.99（原价 $69.99），有现货	2026-12-16	primary
+S4-260	usb摄像头brio105	https://www.logitech.com/en-us/business/shop/p/brio-105-business-webcam	Full HD 1080p business webcam with auto light balance and integrated privacy shutter.	罗技官方 Brio 105 为 1080p 商务 USB 摄像头（自动光平衡+隐私快门）	2026-12-16	primary
+S4-261	usb摄像头brio105价格	https://www.logitech.com/en-us/business/shop/p/brio-105-business-webcam	$39.99 Color Graphite In stock. Ready to ship	罗技官方店 Brio 105 现售 $39.99，有现货（USD）	2026-12-16	primary
+S4-262	coral可得性	https://developers.google.com/coral/products/usb-accelerator	404 | Page Not Found | Google for Developers	Coral USB Accelerator 官方产品页已不存在（2026-12-17 访问返回 404），官方渠道不可购	2026-12-16	primary
+S4-263	dayofai许可	https://dayofai.org/about-us	Day of AI protects your privacy and shares materials freely for noncommercial use under the Creative Commons CC BY-NC-SA 4.0 License	Day of AI（MIT 团队）材料按 CC BY-NC-SA 4.0 分享，仅限非商业使用；材料为英文	2026-12-16	primary
+S4-264	ai4k12许可	https://ai4k12.org/licensing-terms/	are licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License	AI4K12（AAAI/CSTA）材料含 Five Big Ideas 海报按 CC BY-NC-SA 4.0 国际许可发布，商用需另行授权	2026-12-16	primary
+S4-265	codeorg课程范围	https://code.org/en-US/terms-of-service	CodeAI curriculum and tutorial materials (other than proprietary videos and third-party artwork)	CodeAI（原 Code.org）服务条款覆盖其全部课程与教程材料	2026-12-16	primary
+S4-266	codeorg课程许可	https://code.org/en-US/terms-of-service	Creative Commons BY-NC-SA 4.0 licence (subject to express conditions below)	CodeAI 课程与教程材料按 CC BY-NC-SA 4.0 许可（非商业+相同方式共享，修改需署名）	2026-12-16	primary
+S4-267	codeorg代码许可	https://code.org/en-US/terms-of-service	CodeAI code-base on github Apache 2.0 license	CodeAI GitHub 代码库按 Apache 2.0 许可	2026-12-16	primary
+S4-268	ml4k免费声明	https://machinelearningforkids.co.uk/static/languages/en.json?v=391	This free tool introduces machine learning by providing hands-on experiences	Machine Learning for Kids 官网自称免费工具，界面支持简体中文，用于训练文本/图片/数字/声音模型	2026-12-16	primary
+S4-269	ml4k教案许可	https://api.github.com/repos/IBM/taxinomitis-docs/license	"spdx_id":"Apache-2.0"	ML4K 教案与教师笔记库（IBM/taxinomitis-docs）为 Apache-2.0 许可，允许商用与修改	2026-12-16	primary
+S4-270	teachablemachine许可	https://api.github.com/repos/googlecreativelab/teachable-machine-v1/license	"spdx_id":"Apache-2.0"	Teachable Machine 开源代码库（googlecreativelab/teachable-machine-v1）为 Apache-2.0，允许商用与修改	2026-12-16	primary
+S4-271	xuguhao文档许可	https://api.github.com/repos/vvlink/vvBoard-docs/license	"spdx_id":"MIT"	国内开源中小学 AI 教育硬件虚谷号的使用手册库（vvlink/vvBoard-docs）为 MIT 许可	2026-12-16	primary
+S4-272	xuguhao例程许可	https://api.github.com/repos/vvlink/vvBoard-app/license	"spdx_id":"MIT"	虚谷号应用与例程库（vvlink/vvBoard-app）为 MIT 许可，允许商用与修改	2026-12-16	primary
+S5-133	综合所得6万基本减除	https://fgk.chinatax.gov.cn/zcfgk/c100009/c5193028/content.html	居民个人的综合所得，以每一纳税年度的收入额减除费用六万元以及专项扣除、专项附加扣除和依法确定的其他扣除后的余额，为应纳税所得额	个人所得税法第六条：居民个人综合所得以年度收入额减除费用六万元及专项扣除等后的余额为应纳税所得额（年度汇算示例引用）	2026-12-16	primary
+S5-134	经营所得应纳税所得额计算	https://fgk.chinatax.gov.cn/zcfgk/c100009/c5193028/content.html	经营所得，以每一纳税年度的收入总额减除成本、费用以及损失后的余额，为应纳税所得额	个人所得税法第六条：经营所得以每一纳税年度的收入总额减除成本、费用以及损失后的余额为应纳税所得额，个体户按查账征收以此计算	2026-12-16	primary
+S4-273	ai4k12定位	https://ai4k12.org/	national guidelines for AI education for K-12	AI4K12 制定面向 K-12 的 AI 教育国家标准指南（5 大理念）	2026-12-16	primary
+S4-274	ai4k12背景	https://ai4k12.org/	jointly sponsored by AAAI and CSTA	AI4K12 由 AAAI 与 CSTA 联合发起	2026-12-16	primary
+S4-275	ai4k12商用	https://ai4k12.org/licensing-terms/	Other licensing terms are possible by special arrangement	AI4K12 商用等特殊授权需另行联系主席安排	2026-12-16	primary
+S4-276	ml4k中文界面	https://machinelearningforkids.co.uk/static/app.js?v=391	'zh-tw': 'zh-tw', 'zh': 'zh-cn', 'tr': 'tr'	Machine Learning for Kids 界面语言映射含简体中文与繁体中文	2026-12-16	primary
+S4-277	xuguhao定位	https://api.github.com/repos/vvlink/vvBoard-docs	是为中小学编程教育、人工智能教育设计的一款开源硬件	虚谷号是为中小学编程教育、人工智能教育设计的国产开源硬件，手册 MIT 许可	2026-12-16	primary
+S2-101	A1分散采购限额-省级	https://zcc.zufe.edu.cn/info/1027/1412.htm	货物、服务类项目：省级继续100万元不变	浙江省现行分散采购限额标准：货物、服务类项目省级为100万元（浙财采监〔2022〕13号2023年版目录，高校财务处转载）。	2026-12-17	secondary
+S2-102	A1公开招标数额标准	https://zcc.zufe.edu.cn/info/1027/1412.htm	全省货物和服务项目公开招标数额标准，继续400万元不变	浙江省货物和服务项目公开招标数额标准为400万元（全省各级统一）。	2026-12-17	secondary
+S2-103	A1目录现行版本	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=fSv1HA%2BqmlOV9d%2FBWvQmIQ%3D%3D	《浙江省政府集中采购目录及标准（2023年版）》已经省政府同意	浙江政府采购网政策法规栏目现行集中采购目录为2023年版（浙财采监〔2022〕13号），2026-12-17检索未见更新版本。	2026-12-17	primary
+S2-104	A1分散采购限额-市县	https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3586/site/attach/0/686357737c3e4563b07683e53bc6d29f.pdf	市级 (杭州市本级、宁波市本级除外) 50 万元，县级 30 万元	浙江省分散采购限额标准（货物、服务类）：市级（杭甬本级除外）50万元、县级30万元；引文取自原文扫描件OCR文本。	2026-12-17	primary
+S2-105	A2专门面向中小企业	https://gks.mof.gov.cn/guizhangzhidu/202012/P020201228514483258334.pdf	200万元以下的货物和服务采购项目、400万元以下的工程采购项目，适宜由中小企业提供的，采购人应当专门面向中小企业采购	财库〔2020〕46号第七条：采购限额标准以上200万元以下货物和服务项目应专门面向中小企业采购。	2026-12-17	primary
+S2-106	A2预留比例	https://gks.mof.gov.cn/guizhangzhidu/202012/P020201228514483258334.pdf	预留该部分采购项目预算总额的30%以上专门面向中小企业采购，其中预留给小微企业的比例不低于60%	财库〔2020〕46号第八条：超过200万元货物服务项目预留预算总额30%以上面向中小企业，其中小微不低于60%。	2026-12-17	primary
+S2-107	A2价格扣除	https://gks.mof.gov.cn/guizhangzhidu/202012/P020201228514483258334.pdf	给予6%—10%（工程项目为3%—5%）	财库〔2020〕46号：小微企业报价给予6%—10%（工程3%—5%）价格扣除，小型微型同等对待。	2026-12-17	primary
+S2-108	A2价格扣除提高	https://www.shyp.gov.cn/zhengwu/czj-zfcgzcfg/2025/219/8708d3c435e1a7cbc72b8a397b7e5641/adae07d1c24c4270a7e98b113bc56dad.pdf	由财库〔2020〕46号文件规定的6%—10%提高至10%—20%	财库〔2022〕19号：货物服务项目小微企业价格扣除优惠由6%—10%提高至10%—20%（阶段性措施，原执行至2025年底）。	2026-12-17	primary
+S2-109	A3供应商定义	https://www.gjxfj.gov.cn/gjxfj/xxgk/fgwj/flfg/webinfo/2016/03/1460585589877143.htm	供应商是指向采购人提供货物、工程或者服务的法人、其他组织或者自然人	政府采购法第二十一条：供应商包括法人、其他组织或自然人，个体工商户可依法参加政府采购。	2026-12-17	primary
+S2-110	A3个体工商户视同中小企业	https://gks.mof.gov.cn/guizhangzhidu/202012/P020201228514483258334.pdf	符合中小企业划分标准的个体工商户，在政府采购活动中视同中小企业	财库〔2020〕46号第二条：符合中小企业划分标准的个体工商户视同中小企业，可享政府采购扶持政策。	2026-12-17	primary
+S2-111	A4电子卖场适用范围	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=3FTQterGvv2LwGw4i7Kjrw%3D%3D	通过政府采购云平台电子卖场采购分散采购限额标准以下货物的活动	浙财采监〔2025〕3号：采购分散采购限额标准以下货物通过政采云电子卖场进行，供应商入驻及上架免费。	2026-12-17	primary
+S2-112	A4电子卖场交易方式	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=3FTQterGvv2LwGw4i7Kjrw%3D%3D	单笔采购金额达到20万元但未达到分散采购限额标准的项目，采购人原则上采用竞价交易方式	浙财采监〔2025〕3号：单笔20万元至分散采购限额之间原则上竞价，20万元以下按内控制度可直购。	2026-12-17	primary
+S2-201	B5成交记录-台州	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=KiBL4TvnJYratD1EGodU6Q%3D%3D	投标总报价：1758000（元）	黄岩区中小学人工智能通识教育实施项目（台州，公开招标）成交供应商：浙江优数电子商务有限公司；成交金额1,758,000元；公告日期2026-07-13。	2026-12-17	primary
+S2-202	B5成交记录-宁波	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=qPuiv%2Fbew4NbYbu1hle90A%3D%3D	报价：833568（元）	宁波市北仑区教育局人工智能通识教育课程服务项目（宁波，竞争性磋商）成交供应商：北京飞象星球科技有限公司；成交金额833,568元；公告日期2026-12-11。	2026-12-17	primary
+S2-203	B5成交记录-嘉兴	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=aBv1eelvetBihVxS%2BbRP3A%3D%3D	投标报价：597600（元）	嘉兴职业技术学院2026年度教师人工智能素养提升培训服务项目（嘉兴，公开招标）成交供应商：瓴羊智能科技有限公司；成交金额597,600元；公告日期2026-06-22。	2026-12-17	primary
+S2-204	B5成交记录-衢州	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=IbtbuCTpPdEYRkp6MO%2Bfqw%3D%3D	投标报价（元）：719092（元）	衢州市人工智能通识教育培训基地项目（衢州，公开招标）成交供应商：安邦通航智能科技（杭州）有限公司；成交金额719,092元；公告日期2026-08-07。	2026-12-17	primary
+S2-205	B5成交记录-衢州	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=4Pqn8V%2FQGtnskJEKYbfTCA%3D%3D	总价：730000（元）	“人工智能+”课程建设服务（衢州，公开招标）成交供应商：北京翼鸥教育科技有限公司；成交金额730,000元；公告日期2025-09-26。	2026-12-17	primary
+S2-206	B5成交记录-舟山	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=dxtD9K0hE9K1Fm0x9GSn6A%3D%3D	投标报价：440000（元）	六横镇中心小学创客教室设备采购（舟山，公开招标）成交供应商：中国联合网络通信有限公司舟山市分公司；成交金额440,000元；公告日期2026-12-07。	2026-12-17	primary
+S2-207	B5成交记录-宁波	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=isrOUyA5JLg0U3NJB52ttw%3D%3D	投标报价：297800（元）	镇海区尚志中学明德书院校区创客教室设备采购项目（宁波，公开招标）成交供应商：宁波幼竹智能科技有限公司；成交金额297,800元；公告日期2025-09-02。	2026-12-17	primary
+S2-208	B5成交记录-湖州	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=Pvykq3XZcPPHaMlq3uNWAg%3D%3D	报价：2098570（元）	湖州中学教学科创楼项目创客中心航天特色空间设备采购（湖州，公开招标）成交供应商：上海智科未来新技术集团有限公司；成交金额2,098,570元；公告日期2025-04-24。	2026-12-17	primary
+S2-209	B5成交记录-宁波	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=uVHWGdwtpFZ1lgqLSVVWdA%3D%3D	报价：312000（元）	余姚市小学人工智能通识教育项目（宁波，公开招标）成交供应商：中国联合网络通信有限公司宁波市分公司；成交金额312,000元；公告日期2026-12-09。	2026-12-17	primary
+S2-210	B5成交记录-衢州	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=b4L6jCRFypRd54bk7VEH1Q%3D%3D	总价：444800（元）	柯城区实验小学人工智能教学实验室（衢州，公开招标）成交供应商：中国电信股份有限公司衢州分公司；成交金额444,800元；公告日期2025-09-26。	2026-12-17	primary
+S2-211	B5成交记录-温州	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=b19pWWflt1SfimLynVBNFA%3D%3D	总价：2332238（元）	2026年鹿城区“暖心教育”民生实事项目——中小学人工智能教育设备采购项目（温州，公开招标）成交供应商：中国电信股份有限公司温州分公司；成交金额2,332,238元；公告日期2026-10-21。	2026-12-17	primary
+S2-212	B5成交记录-金华	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=pfba0GRvmj%2Ftj6VooRWrbw%3D%3D	总价：400720（元）	2026年义乌市教育局中小学创客设备采购项目（金华，公开招标）成交供应商：杭州昆伦科技开发有限公司；成交金额400,720元；公告日期2026-11-18。	2026-12-17	primary
+S2-213	B5成交记录-金华	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=1vrzYap%2FS1eOoqIKLoPnFQ%3D%3D	总价：392740（元）	金华市婺城区教育局人工智能实验室项目（金华，公开招标）成交供应商：金华市新杰瑞电子有限公司；成交金额392,740元；公告日期2026-08-20。	2026-12-17	primary
+S2-214	B5成交记录-台州	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=jhWp1GM%2FkWQEH5HBlZGTVQ%3D%3D	总价：397910（元）	仙居县实验小学人工智能科创实验室-重新招标（台州，公开招标）成交供应商：仙居县二进制电脑有限公司；成交金额397,910元；公告日期2026-12-07。	2026-12-17	primary
+S2-215	B5成交记录-丽水	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=1zBgb83W1DRkYM85vNQTxA%3D%3D	总价：1049800（元）	青田二中教育集团湖边校区AI人工智能教室项目（丽水，公开招标）成交供应商：牵头供应商：中国联合网络通信有限公司丽水市分公司；成交金额1,049,800元；公告日期2026-11-10。	2026-12-17	primary
+S2-216	B5成交记录-温州	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=NwALulwI0Ni0T8nAxos%2B%2FA%3D%3D	总价：427500（元）	苍南中学人工智能互联网学习空间设备（重）（温州，竞争性谈判）成交供应商：中国电信股份有限公司温州分公司；成交金额427,500元；公告日期2025-11-27。	2026-12-17	primary
+S2-217	B5成交记录-台州	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=4iT8wX0VyzluaoVPoAvWow%3D%3D	报价：2650000（元）	“人工智能”通识教育实施项目（台州，公开招标）成交供应商：牵头供应商：中国电信股份有限公司台州分公司；成交金额2,650,000元；公告日期2026-11-04。	2026-12-17	primary
+S2-218	B5成交记录-杭州	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=p%2FRfo2tSfJ9CdrNbiWDNUg%3D%3D	总价：153195480（元）	余杭区人工智能赋能教育高质量发展项目（初中智慧课堂服务采购）（杭州，公开招标）成交供应商：讯飞智元信息科技有限公司；成交金额153,195,480元；公告日期2026-09-21。	2026-12-17	primary
+S2-219	B5成交记录-嘉兴	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=riCJI3XKYPzgNNLXQWCGwA%3D%3D	总价：399000（元）	央馆人工智能课程规模化应用装备（嘉兴，公开招标）成交供应商：北京京师智诚教育文化有限公司；成交金额399,000元；公告日期2026-09-15。	2026-12-17	primary
+S2-220	B5成交记录-杭州	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=eHG8sf4yytLBawiOHie1vg%3D%3D	报价：780000（元）	浙江省杭州第七中学转塘校区人工智能教育试点二期项目（杭州，公开招标）成交供应商：杭州布谷蓝途科技有限公司；成交金额780,000元；公告日期2025-07-17。	2026-12-17	primary
+S2-230	B6单价-AI通识课程套装	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=dxtD9K0hE9K1Fm0x9GSn6A%3D%3D	人工智能通识课程实操学习套装迪乐姆D-OP-232	六横镇中心小学创客教室项目分项：人工智能通识课程实操学习套装（迪乐姆D-OP-232）单价2400元/套、数量17套（表格数字经文本流核对）。	2026-12-17	primary
+S2-231	B6单价-AI课程平台资源	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=dxtD9K0hE9K1Fm0x9GSn6A%3D%3D	人工智能通识课程学习平台资源迪乐姆定制	六横镇中心小学创客教室项目分项：人工智能通识课程学习平台资源（迪乐姆定制）单价20000元/套、数量1。	2026-12-17	primary
+S2-232	B6单价-AI学习平台	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=isrOUyA5JLg0U3NJB52ttw%3D%3D	人工智能学习平台(课程平台）帕拉卡V1.2.177	镇海区尚志中学创客教室项目分项：人工智能学习平台（课程平台，帕拉卡V1.2.177）单价26000元、数量1。	2026-12-17	primary
+S2-233	B6单价-XR科普精品课	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=Pvykq3XZcPPHaMlq3uNWAg%3D%3D	科普精品课飞蝶19491科普课程	湖州中学创客中心项目分项：XR科普精品课（飞蝶）单价9491元、数量1（表格数字经文本流核对）。	2026-12-17	primary
+S2-234	B6单价-师资培训	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=Pvykq3XZcPPHaMlq3uNWAg%3D%3D	师资培训新起橙12899定制87湖州中学教学科创楼	湖州中学创客中心项目分项：师资培训（新起橙）单价899元、数量12（表格数字经文本流核对）。	2026-12-17	primary
+S2-235	B6单价-竞赛培训	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=Pvykq3XZcPPHaMlq3uNWAg%3D%3D	竞赛培训服务费新起橙43497定制	湖州中学创客中心项目分项：竞赛培训服务费（新起橙）单价3497元、数量4。	2026-12-17	primary
+S2-236	B6折算-教师培训人均	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=aBv1eelvetBihVxS%2BbRP3A%3D%3D	投标报价：597600（元）	嘉职院教师AI素养培训项目成交597600元，按招标要求4期×50人（每期≥4天）折算约2988元/人（4天期）。	2026-12-17	primary
+S2-237	B6折算-课程服务生均	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=5QP%2BMB4tCN8GXcIHtGofVA%3D%3D	面向全区义务教育阶段学生提供课程资源服务，提供每学年约1.8万份的学生材料包	北仑区AI通识课程服务成交833568元，按采购需求每学年约1.8万份学生材料包折算约48元/生·学年。	2026-12-17	primary
+S2-240	B7北仑-需求概述	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=5QP%2BMB4tCN8GXcIHtGofVA%3D%3D	面向全区义务教育阶段学生提供课程资源服务，提供每学年约1.8万份的学生材料包	北仑区AI通识教育课程服务（预算85万）采购需求：面向全区义务教育阶段学生提供课程资源，每学年约1.8万份学生材料包。	2026-12-17	primary
+S2-241	B7北仑-课程门数	https://zcy-gov-open-doc.oss-cn-north-2-gov-1.aliyuncs.com/1023FP/330299/10007036328/202612/2cb9286d-b2f9-41a1-82d0-84f0bcd63951.doc	需提供不少于16门人工智能通识类课程	北仑磋商文件要求：不少于16门人工智能通识类课程，每门配实物材料包，覆盖小学全学段（引文经LibreOffice转文本核对）。	2026-12-17	primary
+S2-242	B7北仑-培训课时	https://zcy-gov-open-doc.oss-cn-north-2-gov-1.aliyuncs.com/1023FP/330299/10007036328/202612/2cb9286d-b2f9-41a1-82d0-84f0bcd63951.doc	单次培训的线上课时数不少于2课时、线下课时数不少于2课时	北仑磋商文件要求：教师培训覆盖全部任课教师，单次培训线上不少于2课时、线下不少于2课时（引文经LibreOffice转文本核对）。	2026-12-17	primary
+S2-243	B7黄岩-专门面向	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=sH7O5Jkwka2vhUtDjnuG9g%3D%3D	本项目为专门面向中小企业采购的项目	黄岩区中小学AI通识教育实施项目（预算180万）公开招标公告：本项目专门面向中小企业采购。	2026-12-17	primary
+S2-244	B7黄岩-课时要求	https://zcy-gov-open-doc.oss-cn-north-2-gov-1.aliyuncs.com/1024FPA/undefined/339900/10007040994/20266/03b6a8e0-bf7d-4b03-a23f-8f3da9107072.doc	面向中小学一至九年级全体学生开设，每学期至少5节，总课时数不少于90节	黄岩招标文件要求：AI通识课程面向一至九年级全体学生，每学期至少5节、总课时不少于90节，服务期2年（引文经LibreOffice转文本核对）。	2026-12-17	primary
+S2-245	B7黄岩-教师培训次数	https://zcy-gov-open-doc.oss-cn-north-2-gov-1.aliyuncs.com/1024FPA/undefined/339900/10007040994/20266/03b6a8e0-bf7d-4b03-a23f-8f3da9107072.doc	相关学科教师提供培训服务不少于3次	黄岩招标文件要求：对全区从事AI通识教育的相关学科教师提供培训不少于3次，服务期2026-09-01至2028-08-31（引文经LibreOffice转文本核对）。	2026-12-17	primary
+S2-246	B7嘉职院-培训规模	https://zcy-gov-open-doc.oss-cn-north-2-gov-1.aliyuncs.com/1024FPA/undefined/330499/10011638013/20265/7cd0ad43-32c5-4d3e-98a8-2021e5c09f1b.docx	2026年度开展至少4期培训，每期线下培训不少于4天	嘉职院教师AI素养培训招标文件：2026年至少4期培训，每期线下不少于4天、每期50人，培育AI先锋教师200人（引文经LibreOffice转文本核对）。	2026-12-17	primary
+S2-247	B7衢州-质保期	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=4Pqn8V%2FQGtnskJEKYbfTCA%3D%3D	所有服务提供免费质量保证期36个月	衢州“人工智能+”课程建设服务项目：课程资源建设60天内完成，免费质保期36个月，成交73万元（北京翼鸥教育）。	2026-12-17	primary
+S2-116	C8优数小型企业声明	https://zcy-gov-open-doc.oss-cn-north-2-gov-1.aliyuncs.com/1024FPA/20267/69ef386f-2fdd-454a-bc78-1daf4de2eea9.pdf	从业人员 20 人，营业收入为 4576.085967 万元	黄岩项目成交供应商浙江优数电子商务有限公司《中小企业声明函》：从业人员20人，属小型企业。	2026-12-17	primary
+S2-117	C8飞象星球中型企业声明	https://zcy-gov-open-doc.oss-cn-north-2-gov-1.aliyuncs.com/1024FPA/202612/7953faea-49d4-4e2d-913f-9b184df2fe20.pdf	资产总额为__7109.13__万元，属于（中型企业）	北仑项目成交供应商北京飞象星球科技有限公司《中小企业声明函》：从业人员209人，属中型企业。	2026-12-17	primary
+M-007	采购规则	https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3586/site/attach/0/686357737c3e4563b07683e53bc6d29f.pdf	除实行框架协议采购外，年度批量预算金额未达到分散采购限额标准的项目，采购人可通过电子卖场采购。电子卖场采购不能满足需求的，采购人可按照本单位内部控制制度自行采购。	未达到分散采购限额的项目，采购人可通过电子卖场采购，电子卖场满足不了的可按本单位内控制度自行采购（扫描件第 6 到 7 页，目视核对）	2026-12-16T19:04:50Z	primary
+M-008	电子卖场	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=3FTQterGvv2LwGw4i7Kjrw%3D%3D	供应商入驻电子卖场及上架商品免费	浙江电子卖场办法：供应商入驻及上架商品免费	2026-12-16T19:04:50Z	primary
+M-009	电子卖场	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=3FTQterGvv2LwGw4i7Kjrw%3D%3D	单笔采购金额未达到20万元的项目，采购人按照其内控制度要求可以采用直购（议价），也可以采用竞价、反拍等交易方式	浙江电子卖场办法：单笔未达 20 万元的项目，采购人按内控制度可以直购	2026-12-16T19:04:50Z	primary
+M-010	电子卖场	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=3FTQterGvv2LwGw4i7Kjrw%3D%3D	浙江省各级国家机关、事业单位和团体组织（以下简称采购人）通过政府采购云平台电子卖场采购分散采购限额标准以下货物的活动	浙江电子卖场办法的适用范围是分散采购限额标准以下的货物	2026-12-16T19:04:50Z	primary
+M-011	学校采购资格	https://www.bjsdfz.com/show-31-3627-1.html	供应商须为在中华人民共和国境内合法注册、具有独立法人资格的企业或机构	北京师范大学附属中学 2026 年 9 月的人工智能通识课程服务询价要求供应商是境内注册、具有独立法人资格的企业或机构	2026-12-16T19:04:50Z	primary
+M-006	采购规则	https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3586/site/attach/0/686357737c3e4563b07683e53bc6d29f.pdf	货物、服务类项目：省级、杭州市本级（不含市辖区）及宁波市本级（不含市辖区）100万元，市级（杭州市本级、宁波市本级除外）50万元，县级30万元	浙江省分散采购限额标准：货物和服务类项目，省本级、杭州市本级、宁波市本级 100 万元，其它市级 50 万元，县级 30 万元（浙财采监〔2022〕13 号，2023-01-01 起实施；扫描件第 5 页目视核对）	2026-12-16T19:09:10Z	primary
+K-001	K瓴羊官网主体	https://www.lydaas.com/service-agreement	本协议由您与瓴羊智能科技有限公司、北京锐讯灵通科技有限公司	瓴羊官网 www.lydaas.com 服务协议签约主体为全称“瓴羊智能科技有限公司”，官网归属确认	2026-12-17	primary
+K-002	K瓴羊电话	https://www.lydaas.com/about	扫码咨询获取方案联系我们400-107-6277	瓴羊官网公开联系电话 400-107-6277	2026-12-17	primary
+K-003	K瓴羊邮箱	https://www.lydaas.com/about	媒体/市场合作：lymarketing@lydaas.com	瓴羊官网公开媒体/市场合作邮箱 lymarketing@lydaas.com	2026-12-17	primary
+K-004	K瓴羊地址	https://www.lydaas.com/about	地址：杭州市余杭区阿里巴巴云谷园区5号楼	瓴羊官网公开联系地址 杭州市余杭区阿里巴巴云谷园区5号楼	2026-12-17	primary
+K-005	K瓴羊生态伙伴入口	https://www.lydaas.com/provider	瓴羊生态服务诚邀全球优秀的合作伙伴加入瓴羊服务生态	官网有“生态伙伴”入口（/provider，入驻申请 ch6egz.aliwork.com/o/lydaas_partner_seek），含软件/服务/培训/分销四类伙伴	2026-12-17	primary
+K-006	K瓴羊主营自述	https://www.lydaas.com/about	瓴羊是阿里巴巴全资子公司，主营数据要素服务	官网自述主营为数据要素服务，未见“课程/人工智能教育”表述；生态伙伴页另有培训赛道自述	2026-12-17	primary
+K-007	K瓴羊培训赛道	https://www.lydaas.com/provider	通过云上培训及认证体系助力打造专业数据人才	瓴羊生态伙伴“培训”赛道自述：培训认证面向企业数据人才，非中小学课程/师资培训	2026-12-17	primary
+S6-001	A树莓派5主板4GB	https://www.waveshare.net/shop/Raspberry-Pi-5-4GB.htm	价格 ¥1299.00 型号 Raspberry Pi 5 - 4GB SKU25837 品牌	微雪电子官方商城在售 树莓派5(Raspberry Pi 5 4GB)主板，标价¥1299.00（含普票，SKU25837），2026-12-17抓取	2026-12-17	primary
+S6-002	A树莓派5主板8GB	https://www.waveshare.net/shop/Raspberry-Pi-5-8GB.htm	价格 ¥1739.00 型号 Raspberry Pi 5 - 8GB SKU25838 品牌	微雪电子官方商城在售 树莓派5(Raspberry Pi 5 8GB)主板，标价¥1739.00（含普票，SKU25838）	2026-12-17	primary
+S6-003	A树莓派5主板4GB第二卖家	https://item.szlcsc.com/22031875.html	商品型号 Raspberry Pi 5 4GB 商品编号 C20625700 包装方式 盒装 商品毛重52.94克(g) 数据手册 EDA模型 最新价格梯度售价折合1盒 1+￥1061.53	立创商城在售 树莓派5 4GB（编号C20625700）现货，含税梯度价1+￥1061.53/个	2026-12-17	primary
+S6-004	A树莓派5主板8GB第二卖家	https://item.szlcsc.com/22031874.html	立创商城设计参考开发板-(1)核心板-(2)Linux开发板方案 数据手册 EDA模型 最新价格梯度售价折合1盒 1+￥1688.79	立创商城在售 树莓派5 8GB（页面型号 Raspberry Pi 5 8GB，编号C20625699）现货，含税梯度价1+￥1688.79/个	2026-12-17	primary
+S6-005	B AI HAT+ 13TOPS	https://www.waveshare.net/shop/Raspberry-Pi-AI-HAT-Plus-13TOPS.htm	价格 ¥638.00 型号 Raspberry Pi AI HAT+ (13T)	微雪电子官方商城在售 树莓派原装 AI HAT+ 13TOPS（Hailo-8L，页面型号 Raspberry Pi AI HAT+ (13T)），标价¥638.00	2026-12-17	primary
+S6-006	B AI HAT+ 26TOPS	https://www.waveshare.net/shop/Raspberry-Pi-AI-HAT-Plus-26TOPS.htm	价格 ¥1006.00 型号 Raspberry Pi AI HAT+ (26T)	微雪电子官方商城在售 树莓派原装 AI HAT+ 26TOPS（Hailo-8，页面型号 Raspberry Pi AI HAT+ (26T)），标价¥1006.00	2026-12-17	primary
+S6-007	B M.2 HAT+	https://www.waveshare.net/shop/M.2-HAT-Plus-Compact.htm	价格 ¥122.00 型号 M.2 HAT+ Compact SKU32665	微雪电子官方商城在售 树莓派原装 M.2 HAT+ Compact（官方Pi5 PCIe转M.2转接板紧凑版，2230盘），标价¥122.00	2026-12-17	primary
+S6-008	C 27W电源	https://www.waveshare.net/shop/Raspberry-Pi-5-Official-27W-PSU-White-CN.htm	数量 1+10+50+100+ 价格 ¥89.89¥87.87¥86.86¥86.46	微雪电子官方商城在售 树莓派5官方原装27W PD电源（白色中规CN），单件¥89.89，10+件¥87.87、50+件¥86.86、100+件¥86.46	2026-12-17	primary
+S6-009	C 主动散热器	https://www.waveshare.net/shop/Raspberry-Pi-5-Official-Active-Cooler.htm	数量 1+10+50+100+ 价格 ¥38.38¥36.36¥35.35¥34.95	微雪电子官方商城在售 树莓派5代官方原装主动散热器，单件¥38.38，10+件¥36.36、50+件¥35.35、100+件¥34.95	2026-12-17	primary
+S6-010	C 主动散热器第二卖家	https://item.szlcsc.com/24028347.html	商品型号 SC1148 商品编号 C22404735 包装方式 盒装 商品毛重29.5克(g) 数据手册 EDA模型 最新价格梯度售价折合1盒 1+￥43.2	立创商城在售 树莓派官方有源冷却器 SC1148（树莓派5配件，描述为有源冷却器），含税价1+￥43.2/个	2026-12-17	primary
+S6-011	C 64GB microSD	https://so.szlcsc.com/global.html?k=SanDisk%2064GB	1+￥107.64 10+￥103.5 现货最快4小时发货 现货1931个/盒 个总额￥107.64 加入购物车 近期成交18单	立创商城搜索报价页 sells 闪迪 microSDXC UHS-I 64GB卡（U1 C10 A1，型号SDSQUNC-064G-ZS3MN，编号C49888483），含税1+￥107.64/个、10+￥103.50/个，现货1931	2026-12-17	primary
+S6-012	D GMK G3 N100官方价	https://gmktec.cn/	配置：SO-DIMM*2；出货 DDR4 3200MT/s | 单条MAX32GB | 存储扩展丰富（M.2 2280 PCIe/M.2 2242 SATA）￥699 起	极摩客(GMKtec)官网首页 GMK G3（芯片标注Intel 12代 N100）迷你主机标价￥699起（起价随配置不同，页面同一商品卡含型号与价格），JS渲染后抓取	2026-12-17	primary
+S6-013	D 极摩客G3 ZOL参考价	https://detail.zol.com.cn/mini-desktop_pc/index2101922.shtml	参考报价：￥668 发布采购需求 在售电商：淘宝¥360	ZOL中关村在线产品页「极摩客G3(N100/准系统无硬盘内存系统)」参考报价￥668（媒体参考价；页面同时显示在售电商淘宝¥360）	2026-12-17	secondary
+S6-014	D 天虹QN10-SE ZOL参考价	https://detail.zol.com.cn/mini-desktop_pc/index2111284.shtml	参考报价：￥569 发布采购需求 产品类型：家用迷你电脑	ZOL中关村在线产品页「天虹(TexHoo) QN10-SE(N100/准系统无内存硬盘带WiFi5)」参考报价￥569（媒体参考价）	2026-12-17	secondary
+S6-015	D 联想百应NUC12 GO ZOL参考价	https://detail.zol.com.cn/mini-desktop_pc/index2112981.shtml	参考报价：￥999 发布采购需求 查看详细报价>商家报价：¥959	ZOL中关村在线产品页「联想百应NUC12 GO(N100/8GB/256GB/单主机)」参考报价￥999，页面另显示商家报价¥959（媒体参考价）	2026-12-17	secondary
+S6-016	E 罗技C922 PRO ZOL参考价	https://detail.zol.com.cn/webcams/index1176145.shtml	参考报价：￥459 在售电商：京东¥363淘宝¥398	ZOL中关村在线产品页「罗技C922 PRO」（1080p USB摄像头，页面参数含1080P：30FPS）参考报价￥459，页面另显示在售电商京东¥363、淘宝¥398（媒体参考价）	2026-12-17	secondary
+S6-017	E EDUP EH1080P6 ZOL参考价	https://detail.zol.com.cn/webcams/index1397010.shtml	参考报价：￥199 商家报价：暂无商家报价	ZOL中关村在线产品页「EDUP EH1080P6翼联摄像头」（型号名含1080P的USB摄像头）参考报价￥199（媒体参考价）	2026-12-17	secondary
+S6-018	F 树莓派AI套装公开价	https://www.waveshare.net/shop/PI5-4GB-AI-Kit-B.htm	数量 1+2+3+4+ 价格 ¥2849.00¥2844.00¥2841.50¥2840.50	微雪电子官方商城在售 树莓派5 4GB「人工智能套餐B(含Hailo-8 Acce A加速板)」整套¥2849.00起，2+¥2844、3+¥2841.50、4+¥2840.50（套装价非20套classroom整包价）	2026-12-17	primary
+S6-019	F 27W电源批量阶梯价	https://www.waveshare.net/shop/Raspberry-Pi-5-Official-27W-PSU-White-CN.htm	1+10+50+100+ 价格 ¥89.89¥87.87¥86.86¥86.46 数量	微雪官方商城对官方27W电源公布数量阶梯价：10+件¥87.87、50+件¥86.86、100+件¥86.46（单件¥89.89）；未找到20套起classroom整包公开价	2026-12-17	primary
+S6-020	D GMK G2 N100官方价	https://gmktec.cn/	GMKG2💻芯片：Intel®12代N100🎮显卡：英特尔超核芯显卡（UP750MHz）💾配置：LPDDR54800MT/s12GB|2242M.2SATA/PCIE兼容￥799起	极摩客(GMKtec)官网首页 GMK G2（芯片标注Intel 12代 N100，LPDDR5 12GB板载）迷你主机标价￥799起，JS渲染后抓取	2026-12-17	primary
+M-012	讲课费标准	https://jcc.wmu.edu.cn/info/1167/3987.htm	中级技术职称及以下专业人员每学时最高不超过300元	浙江省级机关培训费管理办法：中级技术职称及以下专业人员讲课费每学时最高 300 元	2026-12-16T19:12:50Z	primary
+M-013	讲课费标准	https://jcc.wmu.edu.cn/info/1167/3987.htm	本规定适用于省级机关（包括党政机关、人大机关、政协机关、监察机关、审判机关、检察机关、人民团体、民主党派和工商联，以及参照公务员法管理的事业单位，以下简称各单位）使用财政资金举办的理论教育、党性教育、专业化能力提升和知识更新等各类培训	该讲课费标准适用于浙江省级机关及参公事业单位使用财政资金举办的培训，不是对所有学校采购培训服务的限价	2026-12-16T19:12:50Z	primary
+M-014	中标记录	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=wHuhLfpBLW2wQq8IHImoAg==	报价：6974822（元）杭州朴云科技有限公司杭州市西湖区西园八路2号H座1602室	2025 年余杭区人工智能教育进校园等人工智能教学设备采购项目由杭州朴云科技有限公司以 6974822 元成交，供应商地址在杭州市西湖区	2026-12-16T19:13:59Z	primary
+M-015	中标记录	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=jn2yG9qUuW6MAALkciLKPw==	报价：1705776（元）浙江新起橙教育科技有限公司浙江省湖州市吴兴区区府路1188号总部自由港H幢1310室	蜀山小学创客中心采购项目由浙江新起橙教育科技有限公司以 1705776 元成交，供应商地址在湖州市吴兴区	2026-12-16T19:13:59Z	primary
+M-016	开源许可	https://api.github.com/repos/bluenviron/mediamtx/license	"spdx_id":"MIT"	mediamtx 的 GitHub 许可证接口返回 MIT	2026-12-16T19:17:48Z	primary
+M-017	开源许可	https://api.github.com/repos/moby/moby/license	"spdx_id":"Apache-2.0"	Docker Engine（moby） 的 GitHub 许可证接口返回 Apache-2.0	2026-12-16T19:17:48Z	primary
+K-008	K蓝波湾地址	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=98yZy%2Bz0ALs5DO3dF10qVA%3D%3D	投标总报价：1496882（元） 浙江蓝波湾供应链管理有限公司 浙江省台州市路桥区路北街道腾达路699号B-1427室	黄岩区央馆人工智能课程规模化应用项目成交公告：浙江蓝波湾供应链管理有限公司成交149.6882万元，地址台州市路桥区腾达路699号B-1427室	2026-12-17	primary
+K-009	K新起橙地址	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=jn2yG9qUuW6MAALkciLKPw%3D%3D	报价：1705776（元） 浙江新起橙教育科技有限公司 浙江省湖州市吴兴区区府路1188号总部自由港H幢1310室	湖州市教育局蜀山小学创客中心采购项目成交公告：浙江新起橙教育科技有限公司成交170.5776万元，地址吴兴区区府路1188号总部自由港H幢1310室	2026-12-17	primary
+K-010	K国米地址	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=HLiQ7hZT2S9ANbJNqbO%2BQg%3D%3D	报价：494000（元） 杭州国米网络科技有限公司 杭州市滨江区滨安路1197号5幢107室	杭州学军中学人工智能教育应用设备采购（第二次）成交公告：杭州国米网络科技有限公司成交49.4万元，地址滨江区滨安路1197号5幢107室	2026-12-17	primary
+K-011	K奥咔地址	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=RnuMqPjB4%2BhTxAhmCsdSMQ%3D%3D	总价：385556（元） 奥咔（衢州）信息技术有限公司 浙江省衢州市柯城区白云街道芹江东路288号3幢东212B室（自主申报）	柯城区巨化中学人工智能课堂教学实验室成交公告：奥咔（衢州）信息技术有限公司成交38.5556万元，地址衢州市柯城区芹江东路288号3幢东212B室	2026-12-17	primary
+K-012	K企航地址	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=YVp%2BhsKWhqsNNf5kpoe6Ug%3D%3D	报价：779513.50（元） 浙江企航工贸有限公司 龙山镇吕南宅四村长龙南路178号	金华市婺城区教育局创客、科学等专用教室设备采购与安装项目成交公告：浙江企航工贸有限公司成交77.95135万元，地址龙山镇吕南宅四村长龙南路178号	2026-12-17	primary
+K-013	K朴云地址	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=UJwtQrwHKNI6Z8S4DD391A%3D%3D	杭州市西湖区西园八路2号H座1602室	2025年余杭区人工智能教育进校园及贤和分院人工智能教学设备采购项目合同公告：杭州朴云科技有限公司，合同金额6974822元，地址杭州市西湖区西园八路2号H座1602室	2026-12-17	primary
+K-014	K泓淅地址	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=lubJNaaoG22ZhmCVM2IlbA%3D%3D	浙江省宁波市鄞州区首南街道学府路5号浙江大学“五位一体”校区16号楼305室	宁波市海曙中学新工科人工智能实验室项目合同公告：宁波泓淅科技有限公司，合同金额1967950元，地址鄞州区学府路5号16号楼305室；另中宁波科创中学人工智能实验室项目	2026-12-17	primary
+K-015	K国米官网与电话	https://www.zuihuixue.com	杭州国米网络科技有限公司客服电话：400-879-8511	国米网络自营教育产品官网 www.zuihuixue.com（最慧学），页脚公司全称与客服电话400-879-8511	2026-12-17	primary
+K-016	K国米主营自述	https://www.zuihuixue.com	最慧学-基础教育质量评测与提高系统	官网自述主营：基础教育质量评测与提高系统（在线作业/组卷/题库），无“人工智能教育/师资培训”字样	2026-12-17	primary
+K-017	K汇萃官网	https://www.hc-vision.cn/index/about	杭州汇萃智能科技有限公司成立于2012年3月，总部位于浙江省杭州市余杭区海创园	汇萃智能官网 www.hc-vision.cn 公司简介页含全称，官网归属确认	2026-12-17	primary
+K-018	K汇萃电话	https://www.hc-vision.cn/index/contact	邮箱：zhangl@hc-vision.cn电话：400-8919-718	汇萃官网联系页公开电话 400-8919-718（另有0571-28968088为招聘热线、13083950026为手机，均不采用）	2026-12-17	primary
+K-019	K汇萃邮箱	https://www.hc-vision.cn/index/contact	邮箱：zhangl@hc-vision.cn	汇萃官网联系页公开商务邮箱 zhangl@hc-vision.cn；总部另有 zongjb@hc-vision.cn	2026-12-17	primary
+K-020	K汇萃地址	https://www.hc-vision.cn/index/contact	浙江省杭州市余杭区文一西路998号杭州未来科技城（海创园）19幢4楼400-8919-718	汇萃官网公开总部地址 杭州市余杭区文一西路998号海创园19幢4楼	2026-12-17	primary
+K-021	K汇萃渠道入口	https://www.hc-vision.cn/index/contact	诚招代理杭州汇萃智能科技有限公司	官网联系页设“诚招代理”招商代理入口，导航另有“招商加盟”栏目	2026-12-17	primary
+K-022	K汇萃主营自述	https://www.hc-vision.cn/index/about	构建了从课程开发、实训中心建设、师资培训到技能竞赛的全链条教育服务体系	官网自述面向高校及职业院校提供机器视觉实训设备并含师资培训与课程开发——与课题方案高度相关	2026-12-17	primary
+M-020	中标记录	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=98yZy%2Bz0ALs5DO3dF10qVA%3D%3D	投标总报价：1496882（元）浙江蓝波湾供应链管理有限公司浙	央馆人工智能课程规模化应用项目（黄岩区教育局）由浙江蓝波湾供应链管理有限公司以 1496882 元成交	2026-12-16T19:25:20Z	primary
+M-021	中标记录	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=HLiQ7hZT2S9ANbJNqbO%2BQg%3D%3D	地址1报价：494000（元）杭州国米网络科技有限公司杭	杭州学军中学人工智能教育应用设备采购（第二次）由杭州国米网络科技有限公司以 494000 元成交	2026-12-16T19:25:20Z	primary
+M-022	中标记录	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=h%2BP3hdzN5liWhCuv3QCWLQ%3D%3D	地址1报价：1188000（元）宁波泓淅科技有限公司浙	宁波科创中学人工智能实验室建设项目由宁波泓淅科技有限公司以 1188000 元成交	2026-12-16T19:25:20Z	primary
+M-023	中标记录	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=RnuMqPjB4%2BhTxAhmCsdSMQ%3D%3D	地址1总价：385556（元）奥咔（衢州）信息技术有限公司浙	人工智能课堂教学实验室（衢州市柯城区巨化中学）由奥咔（衢州）信息技术有限公司以 385556 元成交	2026-12-16T19:25:20Z	primary
+M-024	中标记录	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=YVp%2BhsKWhqsNNf5kpoe6Ug%3D%3D	报价：779513.50（元）浙江企航工贸有限公司	金华市婺城区教育局创客、科学等专用教室设备采购与安装项目由浙江企航工贸有限公司以 779513.50 元成交	2026-12-16T19:25:33Z	primary
+M-025	中标记录	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=m31op48gMjUKNfcK0IWU1Q==	总价：36183750（元）杭州中含创新科技有限公司浙江省杭州市西湖区申花路789号剑桥公社D座505室	余杭区人工智能教育迭代升级工程建设由杭州中含创新科技有限公司以 36183750 元成交，供应商地址在杭州市西湖区	2026-12-16T19:25:33Z	primary
+M-026	中标记录	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=CXguaJcc5y60O7Cs6bRsKg==	投标报价：1967950（元）宁波泓淅科技有限公司浙江省宁波市鄞州区首南街道学府路5号	宁波市海曙中学新工科人工智能实验室建设采购项目由宁波泓淅科技有限公司以 1967950 元成交	2026-12-16T19:25:33Z	primary
+K-023	K智科官网	http://www.shzkie.com	沪ICP备11008038号-1上海智科未来新技术集团有限公司	智科集团官网 www.shzkie.com 页脚含全称，官网归属确认	2026-12-17	primary
+K-024	K智科地址	http://www.shzkie.com/ContactUs.aspx	上海智科未来新技术集团有限公司地址：浦东新区沪南路2218号中环中心BHC东座28层	官网联系页公开总部地址 上海市浦东新区沪南路2218号中环中心BHC东座28层，并在杭州余杭区古墩路1333号设杭州分公司	2026-12-17	primary
+K-025	K智科电话	http://www.shzkie.com/ContactUs.aspx	电话：021-20226130	官网联系页公开总部座机 021-20226130	2026-12-17	primary
+K-026	K智科邮箱	http://www.shzkie.com/ContactUs.aspx	邮箱：chenxl@shzkie.com	官网联系页公开总部邮箱 chenxl@shzkie.com	2026-12-17	primary
+K-027	K智科主营自述	http://www.shzkie.com/About.aspx	是国内领先的科技教育实验室与人工智能教育整体供应商	官网自述：人工智能教育整体供应商，提供跨学科创新实验室、学科教室、人工智能教育产品与课程一站式解决方案——与课题方案高度相关	2026-12-17	primary
+K-028	K优数地址	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=KiBL4TvnJYratD1EGodU6Q%3D%3D	投标总报价：1758000（元） 浙江优数电子商务有限公司 中心大道台州创业服务园东港园区四楼	黄岩区中小学人工智能通识教育实施项目成交公告：浙江优数电子商务有限公司成交175.8万元，地址台州中心大道台州创业服务园东港园区四楼	2026-12-17	primary
+K-029	K布谷蓝途地址	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=eHG8sf4yytLBawiOHie1vg%3D%3D	报价：780000（元） 杭州布谷蓝途科技有限公司 浙江省杭州市余杭区仓前街道欧美金融城4幢2603室	杭州第七中学人工智能教育试点二期项目成交公告：杭州布谷蓝途科技有限公司成交78万元，地址余杭区仓前街道欧美金融城4幢2603室	2026-12-17	primary
+K-030	K幼竹地址	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=isrOUyA5JLg0U3NJB52ttw%3D%3D	投标报价：297800（元） 宁波幼竹智能科技有限公司 扬善路75号002幢5-1-10室	镇海区尚志中学明德书院校区创客教室设备采购项目成交公告：宁波幼竹智能科技有限公司成交29.78万元，地址扬善路75号002幢5-1-10室	2026-12-17	primary
+K-031	K昆伦地址	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=pfba0GRvmj%2Ftj6VooRWrbw%3D%3D	投标总价：400720（元） 杭州昆伦科技开发有限公司 杭州市西湖区文三路121号722室	2026年义乌市教育局中小学创客设备采购项目成交公告：杭州昆伦科技开发有限公司成交40.072万元，地址杭州市西湖区文三路121号722室	2026-12-17	primary
+K-032	K新杰瑞地址	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=1vrzYap%2FS1eOoqIKLoPnFQ%3D%3D	总价：392740（元） 金华市新杰瑞电子有限公司 浙江省金华市婺城区双龙南街307号公元大厦20楼2005室	金华市婺城区教育局人工智能实验室项目成交公告：金华市新杰瑞电子有限公司成交39.274万元，地址婺城区双龙南街307号公元大厦20楼2005室	2026-12-17	primary
+K-033	K二进制地址	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=jhWp1GM%2FkWQEH5HBlZGTVQ%3D%3D	总价：397910（元） 仙居县二进制电脑有限公司 仙居县环城北路479号电商大楼411室	仙居县实验小学人工智能科创实验室（重新招标）成交公告：仙居县二进制电脑有限公司成交39.791万元，地址仙居县环城北路479号电商大楼411室	2026-12-17	primary
+K-034	K联盈地址	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=ZSUoQIOXyPnxBZkYuP5FRA%3D%3D	报价：678888（元） 江山联盈信息科技有限公司 浙江省衢州市江山市凤林镇凤里村达厅埂21号（自主申报）	江山市中小学创客教学空间采购项目成交公告：江山联盈信息科技有限公司成交67.8888万元，地址江山市凤林镇凤里村达厅埂21号	2026-12-17	primary
+K-035	K安邦通航地址	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=IbtbuCTpPdEYRkp6MO%2Bfqw%3D%3D	安邦通航智能科技（杭州）有限公司 浙江省杭州市西湖区转塘街道灵凤街9号西投横创商务中心c6座4楼401	衢州市人工智能通识教育培训基地项目成交公告：安邦通航智能科技（杭州）有限公司成交71.9092万元，地址杭州市西湖区转塘街道灵凤街9号西投横创商务中心c6座4楼401	2026-12-17	primary
+K-036	K慧研地址	https://zfcg.czt.zj.gov.cn/portal/detail?articleId=xeopFz%2B13mdD2DoiUDKrLg%3D%3D	金华慧研科技有限公司 浙江省金华市婺城区新狮街道北二环西路3739号浙师大科技园2号楼2-109	嘉善中专人工智能与工业视觉综合设备采购成交公告：金华慧研科技有限公司成交59万元，地址婺城区新狮街道北二环西路3739号浙师大科技园2号楼2-109	2026-12-17	primary
+K-037	K慧研主营佐证	https://zcgs.zjnu.edu.cn/2024/0711/c12041a472627/page.htm	金华慧研科技有限公司，公司创始人、浙师大教授兰虎介绍了公司在教学机器人方面的研发产品及技术团队情况	浙师大资产经营公司官网新闻：慧研主营教学机器人研发（渠道：所在科技园官网，非公司自营页面）	2026-12-17	secondary
+K-038	K安邦通航主营佐证	https://www.zjabhw.com/newsinfo.aspx?newsId=42798717AD5F7773	带领教学团队开展无人机执照20余期，共培训学员近800人	控股母公司安邦护卫集团官网新闻描述安邦通航无人机培训业务；公司无独立官网（渠道：母公司官网）	2026-12-17	secondary
